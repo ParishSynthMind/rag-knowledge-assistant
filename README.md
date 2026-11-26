@@ -2,6 +2,8 @@
 
 A document Q&A system that answers questions grounded **only** in a provided knowledge base — no hallucinated answers, and an honest "I don't know" when the knowledge base doesn't cover it.
 
+**Status:** tested live on 23 October 2026 with a real Anthropic API key (ingest, retrieval and answers) on a 3-document fictional knowledge base. Only that small sample was tried, no large or real client document sets. The AI disclosure line is covered by offline tests.
+
 ## How it works
 
 1. **Ingest** — markdown documents are split into chunks by section heading, then embedded locally with `sentence-transformers` (no external embeddings API or account needed).
