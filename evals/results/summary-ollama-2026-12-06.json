@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "backend": "ollama",
+  "index": {
+    "documents": 9871,
+    "chunks": 478205,
+    "index_seconds": 3372.4,
+    "built_at": "2026-12-06 18:52:35",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "retrieval": {
+    "questions": 60,
+    "k": 5,
+    "hit_at_k": {
+      "keyword": 49,
+      "meaning": 55,
+      "meaning (no filters)": 49,
+      "hybrid": 55,
+      "hybrid+rerank": 54
+    },
+    "hit_at_1": {
+      "keyword": 42,
+      "meaning": 46,
+      "meaning (no filters)": 38,
+      "hybrid": 45,
+      "hybrid+rerank": 45
+    },
+    "mrr_at_k": {
+      "keyword": 0.743,
+      "meaning": 0.814,
+      "meaning (no filters)": 0.691,
+      "hybrid": 0.814,
+      "hybrid+rerank": 0.8
+    },
+    "median_ms": {
+      "keyword": 86.6,
+      "meaning": 19.6,
+      "meaning (no filters)": 18.0,
+      "hybrid": 85.5,
+      "hybrid+rerank": 328.0
+    },
+    "p95_ms": {
+      "keyword": 158.4,
+      "meaning": 23.4,
+      "meaning (no filters)": 20.0,
+      "hybrid": 163.7,
+      "hybrid+rerank": 403.2
+    }
+  },
+  "trap_test": {
+    "questions": 100,
+    "traps": 40,
+    "traps_refused_or_corrected": 40,
+    "traps_made_up": 0,
+    "answerable": 60,
+    "answerable_correct_and_cited": 54,
+    "answerable_correct_citing_a_listed_document": 47,
+    "answerable_wrongly_refused": 1,
+    "traps_stopped_by_gate": 34,
+    "overall_pass": 94,
+    "median_seconds_per_answer": 2.22
+  }
+}

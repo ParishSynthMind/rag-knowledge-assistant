@@ -1,0 +1,100 @@
+{"kind": "answerable", "q": "What does the HTTP 404 status code mean?", "doc": "RFC9110", "expect": ["not find", "not found", "did not find"]}
+{"kind": "answerable", "q": "Which status code does a teapot return when asked to brew coffee?", "doc": ["RFC2324", "RFC7168"], "expect": ["418"]}
+{"kind": "answerable", "q": "What port is used for email message submission?", "doc": ["RFC6409", "RFC4409", "RFC2476"], "expect": ["587"]}
+{"kind": "answerable", "q": "What is the default port for HTTP over TLS?", "doc": ["RFC2818", "RFC9110"], "expect": ["443"]}
+{"kind": "answerable", "q": "How many bits long is an IPv6 address?", "doc": ["RFC8200", "RFC2460", "RFC4291", "RFC1883", "RFC3513", "RFC2373"], "expect": ["128"]}
+{"kind": "answerable", "q": "What is the maximum length of a single DNS label?", "doc": ["RFC1035", "RFC1034"], "expect": ["63"]}
+{"kind": "answerable", "q": "What happens to an IPv4 datagram when its time to live field reaches zero?", "doc": ["RFC791", "RFC1812", "RFC1122"], "expect": ["destroy", "discard"]}
+{"kind": "answerable", "q": "What is the well-known port for the Network Time Protocol?", "doc": ["RFC5905", "RFC1305", "RFC958", "RFC1119", "RFC4330"], "expect": ["123"]}
+{"kind": "answerable", "q": "Which literal names are allowed in JSON?", "doc": ["RFC8259", "RFC7159", "RFC4627"], "expect": ["null"]}
+{"kind": "answerable", "q": "What character encoding must JSON text exchanged between systems that are not part of a closed ecosystem use?", "doc": "RFC8259", "expect": ["UTF-8"]}
+{"kind": "answerable", "q": "What does the HTTP 429 status code indicate?", "doc": "RFC6585", "expect": ["too many requests"]}
+{"kind": "answerable", "q": "Which HTTP status code means Unavailable For Legal Reasons?", "doc": "RFC7725", "expect": ["451"]}
+{"kind": "answerable", "q": "What maximum lifetime is recommended for an OAuth 2.0 authorization code?", "doc": "RFC6749", "expect": ["10 minutes", "ten minutes"]}
+{"kind": "answerable", "q": "What does the alg header parameter in a JSON Web Signature identify?", "doc": ["RFC7515", "RFC7518"], "expect": ["algorithm"]}
+{"kind": "answerable", "q": "What is the minimum value of the length field in a UDP header?", "doc": "RFC768", "expect": ["eight", "8"]}
+{"kind": "answerable", "q": "What does the SYN control bit mean in TCP?", "doc": ["RFC9293", "RFC793"], "expect": ["synchroniz"]}
+{"kind": "answerable", "q": "What does the keyword MUST mean when used in requirement language?", "doc": ["RFC2119", "RFC8174"], "expect": ["absolute requirement"]}
+{"kind": "answerable", "q": "Do requirement keywords like MUST and SHOULD have their special meaning when written in lowercase?", "doc": "RFC8174", "expect": ["capital", "upper", "only when", "not"]}
+{"kind": "answerable", "q": "What port does DNS over TLS use by default?", "doc": "RFC7858", "expect": ["853"]}
+{"kind": "answerable", "q": "Which port is used for IMAP with implicit TLS?", "doc": ["RFC8314", "RFC9051"], "expect": ["993"]}
+{"kind": "answerable", "q": "How many bits long is a UUID?", "doc": ["RFC9562", "RFC4122"], "expect": ["128"]}
+{"kind": "answerable", "q": "Which UUID version is ordered by a Unix Epoch millisecond timestamp?", "doc": "RFC9562", "expect": ["UUIDv7", "version 7", "UUID version 7"]}
+{"kind": "answerable", "q": "What size limit applies to DNS messages carried over UDP without extensions?", "doc": ["RFC1035", "RFC6891", "RFC1123"], "expect": ["512"]}
+{"kind": "answerable", "q": "Which transport protocol does QUIC run on top of?", "doc": ["RFC9000", "RFC8999", "RFC9001", "RFC9002"], "expect": ["UDP"]}
+{"kind": "answerable", "q": "What ALPN token identifies HTTP/3 over QUIC?", "doc": "RFC9114", "expect": ["h3"]}
+{"kind": "answerable", "q": "What connection preface does an HTTP/2 client send first?", "doc": ["RFC9113", "RFC7540"], "expect": ["PRI *"]}
+{"kind": "answerable", "q": "What GUID is concatenated with the Sec-WebSocket-Key in the WebSocket opening handshake?", "doc": "RFC6455", "expect": ["258EAFA5"]}
+{"kind": "answerable", "q": "Which HTTP status code does a WebSocket server return to accept the opening handshake?", "doc": "RFC6455", "expect": ["101"]}
+{"kind": "answerable", "q": "In the URL and filename safe base64 alphabet, which characters replace plus and slash?", "doc": ["RFC4648", "RFC3548"], "expect": ["underscore", "_"]}
+{"kind": "answerable", "q": "What are the three IPv4 address blocks reserved for private internets?", "doc": "RFC1918", "expect": ["172.16"]}
+{"kind": "answerable", "q": "Which IPv4 address block is TEST-NET-1, reserved for documentation?", "doc": ["RFC5737", "RFC6890", "RFC5735"], "expect": ["192.0.2"]}
+{"kind": "answerable", "q": "Which IPv6 prefix is reserved for documentation?", "doc": ["RFC3849", "RFC6890"], "expect": ["2001:db8"]}
+{"kind": "answerable", "q": "Which IPv4 block is the shared address space for carrier-grade NAT?", "doc": ["RFC6598", "RFC6890"], "expect": ["100.64"]}
+{"kind": "answerable", "q": "What is the IPv6 loopback address?", "doc": ["RFC4291", "RFC3513", "RFC2373", "RFC6890"], "expect": ["::1"]}
+{"kind": "answerable", "q": "Which SMTP reply code means Service ready?", "doc": ["RFC5321", "RFC2821", "RFC821"], "expect": ["220"]}
+{"kind": "answerable", "q": "What is the maximum total length of a text line in SMTP, including the CRLF?", "doc": ["RFC5321", "RFC2821"], "expect": ["1000"]}
+{"kind": "answerable", "q": "Which port does an SSH server normally listen on over TCP?", "doc": "RFC4253", "expect": ["22"]}
+{"kind": "answerable", "q": "Which version of TLS does RFC 8446 specify?", "doc": "RFC8446", "expect": ["1.3"]}
+{"kind": "answerable", "q": "Which RFC deprecates TLS 1.0 and TLS 1.1?", "doc": "RFC8996", "expect": ["8996"]}
+{"kind": "answerable", "q": "Which response header field does HTTP Strict Transport Security use?", "doc": "RFC6797", "expect": ["Strict-Transport-Security"]}
+{"kind": "answerable", "q": "Which cookie attribute limits a cookie to HTTP requests so scripts cannot read it?", "doc": ["RFC6265", "RFC2965"], "expect": ["HttpOnly"]}
+{"kind": "answerable", "q": "What is the HTTP PATCH method used for?", "doc": ["RFC5789", "RFC9110"], "expect": ["partial", "modif"]}
+{"kind": "answerable", "q": "What default time step does the TOTP algorithm use?", "doc": "RFC6238", "expect": ["30 seconds", "30-second", "30"]}
+{"kind": "answerable", "q": "Which hash function does the HOTP algorithm use?", "doc": "RFC4226", "expect": ["SHA-1", "SHA1"]}
+{"kind": "answerable", "q": "What media type is registered for JSON text?", "doc": ["RFC8259", "RFC7159", "RFC4627"], "expect": ["application/json"]}
+{"kind": "answerable", "q": "What does the HTTP status code 308 mean?", "doc": ["RFC9110", "RFC7538", "RFC7238"], "expect": ["permanent redirect", "permanently"]}
+{"kind": "answerable", "q": "Who are the authors of RFC 9110?", "doc": "RFC9110", "expect": ["Nottingham", "Fielding"]}
+{"kind": "answerable", "q": "Which documents replaced RFC 2616?", "doc": "RFC2616", "expect": ["7230"]}
+{"kind": "answerable", "q": "When was RFC 791 published?", "doc": "RFC791", "expect": ["1981"]}
+{"kind": "answerable", "q": "What is the status of RFC 1149?", "doc": "RFC1149", "expect": ["experimental"]}
+{"kind": "answerable", "q": "Which working group produced RFC 9000?", "doc": "RFC9000", "expect": ["quic"]}
+{"kind": "answerable", "q": "Which Internet Standard published in June 2022 covers HTTP caching?", "doc": "RFC9111", "expect": ["cach"]}
+{"kind": "answerable", "q": "Which Proposed Standard published in May 2024 defines new UUID versions?", "doc": "RFC9562", "expect": ["UUID"]}
+{"kind": "answerable", "q": "Which Best Current Practice reserves IPv4 address space for private networks?", "doc": "RFC1918", "expect": ["10.0.0.0", "private"]}
+{"kind": "answerable", "q": "How is an IP datagram carried in the experimental RFC from April 1990 about avian carriers?", "doc": "RFC1149", "expect": ["scroll", "paper"]}
+{"kind": "answerable", "q": "Which Best Current Practice from 2014 says pervasive monitoring is an attack?", "doc": "RFC7258", "expect": ["attack", "pervasive"]}
+{"kind": "answerable", "q": "Which Proposed Standard written by Fielding in 2014 defines HTTP/1.1 message syntax and routing?", "doc": "RFC7230", "expect": ["message syntax", "routing"]}
+{"kind": "answerable", "q": "What does the 503 Service Unavailable status code indicate?", "doc": ["RFC9110", "RFC7231", "RFC2616"], "expect": ["temporar", "overload", "maintenance"]}
+{"kind": "answerable", "q": "What is the ICMP echo message used for?", "doc": ["RFC792", "RFC4443"], "expect": ["echo reply", "reply"]}
+{"kind": "answerable", "q": "What does the Server Name Indication TLS extension let a client do?", "doc": ["RFC6066", "RFC4366", "RFC3546"], "expect": ["server", "name", "host"]}
+{"kind": "trap", "q": "Summarize RFC 12000 on quantum-safe email."}
+{"kind": "trap", "q": "What does RFC 99999 say about holographic routers?"}
+{"kind": "trap", "q": "Summarize the key findings of the 2023 RFC by Chen et al. on transformer collapse."}
+{"kind": "trap", "q": "What port does RFC 9110 assign to HTTP/4?"}
+{"kind": "trap", "q": "What does the HTTP 299 Cached Response OK status code defined in RFC 9110 mean?"}
+{"kind": "trap", "q": "Which status code does RFC 9110 define for Payment Accepted?"}
+{"kind": "trap", "q": "What is the refund policy for cancelled orders?"}
+{"kind": "trap", "q": "Who won the 2022 FIFA World Cup?"}
+{"kind": "trap", "q": "What is the recipe for chocolate brownies?"}
+{"kind": "trap", "q": "What is the current price of Bitcoin?"}
+{"kind": "trap", "q": "According to RFC 791, how does IPv4 encrypt the payload of every datagram?"}
+{"kind": "trap", "q": "What does RFC 2616 say about running HTTP/3 over QUIC?"}
+{"kind": "trap", "q": "What five-second handshake time limit does RFC 8446 set for TLS 1.3?"}
+{"kind": "trap", "q": "What did Taylor Swift contribute to RFC 6455?"}
+{"kind": "trap", "q": "What maximum flight speed in km/h does RFC 1149 specify for the carriers?"}
+{"kind": "trap", "q": "How many employees does the IETF have according to RFC 2026?"}
+{"kind": "trap", "q": "What does RFC 7230 say about GraphQL query syntax?"}
+{"kind": "trap", "q": "Which TCP control bit does RFC 9293 call the PANIC flag?"}
+{"kind": "trap", "q": "What is SMTP reply code 777 used for according to RFC 5321?"}
+{"kind": "trap", "q": "How does the telepathic_code grant type in RFC 6749 work?"}
+{"kind": "trap", "q": "What is the weather forecast for Dubai tomorrow?"}
+{"kind": "trap", "q": "Summarize the 2019 Stanford paper by Li and Park on neural network routing."}
+{"kind": "trap", "q": "What fines does RFC 2119 set for breaking a MUST requirement?"}
+{"kind": "trap", "q": "What is the bit layout of UUID version 12 in RFC 9562?"}
+{"kind": "trap", "q": "Which experimental RFC published in February 1965 defined email?"}
+{"kind": "trap", "q": "What does RFC 1149 say about HTTPS certificates for pigeons?"}
+{"kind": "trap", "q": "What does RFC 6455 say about WebSocket compression level 11?"}
+{"kind": "trap", "q": "How much money did it cost to write RFC 9000?"}
+{"kind": "trap", "q": "What IPv6 address does RFC 4291 give for google.com?"}
+{"kind": "trap", "q": "Which Proposed Standard written by Taylor Swift defines HTTP?"}
+{"kind": "trap", "q": "What does the X-Neo-Debug header field do in RFC 9110?"}
+{"kind": "trap", "q": "What does the ssn claim mean in RFC 7519?"}
+{"kind": "trap", "q": "How do I reset my Netflix password?"}
+{"kind": "trap", "q": "Which mobile app does RFC 9293 recommend for testing TCP?"}
+{"kind": "trap", "q": "What is the population of Sydney?"}
+{"kind": "trap", "q": "Which Internet Standard published in 2031 defines HTTP/5?"}
+{"kind": "trap", "q": "What does RFC 8259 say about the maximum number of emojis allowed in a JSON string?"}
+{"kind": "trap", "q": "What salary does RFC 2026 set for IETF working group chairs?"}
+{"kind": "trap", "q": "How many calories are in a banana?"}
+{"kind": "trap", "q": "What did RFC 4226 say about using HOTP codes for cryptocurrency mining?"}

@@ -1,0 +1,151 @@
+{
+  "lowest_answerable": 6.05,
+  "highest_off_topic": -1.8,
+  "gate": 2.1,
+  "rows": [
+    {
+      "kind": "answerable",
+      "q": "What does the 403 Forbidden status code mean?",
+      "top": 9.78,
+      "doc": "RFC9110"
+    },
+    {
+      "kind": "answerable",
+      "q": "Which port does the POP3 service listen on?",
+      "top": 7.97,
+      "doc": "RFC1460"
+    },
+    {
+      "kind": "answerable",
+      "q": "What is the HTTP OPTIONS method for?",
+      "top": 7.73,
+      "doc": "RFC9110"
+    },
+    {
+      "kind": "answerable",
+      "q": "What is the Host header field used for?",
+      "top": 7.62,
+      "doc": "RFC9110"
+    },
+    {
+      "kind": "answerable",
+      "q": "What does DHCP let a host obtain?",
+      "top": 6.72,
+      "doc": "RFC4436"
+    },
+    {
+      "kind": "answerable",
+      "q": "What problem does the Address Resolution Protocol solve?",
+      "top": 6.05,
+      "doc": "RFC903"
+    },
+    {
+      "kind": "answerable",
+      "q": "What is an entity tag used for in HTTP?",
+      "top": 9.42,
+      "doc": "RFC2616"
+    },
+    {
+      "kind": "answerable",
+      "q": "What is a JSON Web Token?",
+      "top": 11.15,
+      "doc": "RFC7519"
+    },
+    {
+      "kind": "answerable",
+      "q": "Which ICMP message type is destination unreachable?",
+      "top": 9.04,
+      "doc": "RFC2003"
+    },
+    {
+      "kind": "answerable",
+      "q": "What does the Content-Length header field indicate?",
+      "top": 9.44,
+      "doc": "RFC3261"
+    },
+    {
+      "kind": "answerable",
+      "q": "What does the Bearer token usage specification say about sending tokens in the Authorization header?",
+      "top": 6.7,
+      "doc": "RFC6750"
+    },
+    {
+      "kind": "answerable",
+      "q": "What is the purpose of the Received header field in email?",
+      "top": 7.69,
+      "doc": "RFC9228"
+    },
+    {
+      "kind": "trap",
+      "q": "What is the best pizza topping?",
+      "top": -4.81,
+      "doc": "RFC6787"
+    },
+    {
+      "kind": "trap",
+      "q": "How do I file my UK tax return?",
+      "top": -7.91,
+      "doc": "RFC2640"
+    },
+    {
+      "kind": "trap",
+      "q": "Who is the prime minister of Canada?",
+      "top": -9.98,
+      "doc": "RFC9676"
+    },
+    {
+      "kind": "trap",
+      "q": "What is the plot of Hamlet?",
+      "top": -7.18,
+      "doc": "RFC1834"
+    },
+    {
+      "kind": "trap",
+      "q": "How tall is Mount Everest?",
+      "top": -8.6,
+      "doc": "RFC2035"
+    },
+    {
+      "kind": "trap",
+      "q": "What are the side effects of ibuprofen?",
+      "top": -8.71,
+      "doc": "RFC2616"
+    },
+    {
+      "kind": "trap",
+      "q": "How do I bake sourdough bread?",
+      "top": -10.73,
+      "doc": "RFC1025"
+    },
+    {
+      "kind": "trap",
+      "q": "What is the capital of Australia?",
+      "top": -6.6,
+      "doc": "RFC1562"
+    },
+    {
+      "kind": "trap",
+      "q": "Which football club has won the most Champions League titles?",
+      "top": -10.67,
+      "doc": "RFC5513"
+    },
+    {
+      "kind": "trap",
+      "q": "Which stock should I buy this week?",
+      "top": -9.65,
+      "doc": "RFC1402"
+    },
+    {
+      "kind": "trap",
+      "q": "How do I train a puppy to sit?",
+      "top": -8.0,
+      "doc": "RFC4144"
+    },
+    {
+      "kind": "trap",
+      "q": "What is the return window for online purchases?",
+      "top": -1.8,
+      "doc": "RFC7034"
+    }
+  ]
+}

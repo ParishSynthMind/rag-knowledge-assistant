@@ -1,0 +1,7 @@
+{
+  "documents": 9871,
+  "chunks": 478205,
+  "index_seconds": 3372.4,
+  "built_at": "2026-12-06 18:52:35",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

@@ -3,13 +3,20 @@ RAG (Retrieval-Augmented Generation) demo.
 
 Ingests markdown documents, chunks them by section, embeds the chunks locally
 (no external embeddings account needed), retrieves the most relevant chunks
-for a question, and asks Claude to answer grounded only in those chunks -
+for a question, and asks the AI to answer grounded only in those chunks -
 with citations back to the source document, and an honest "not covered" when
 the knowledge base doesn't have the answer.
 
-Usage:
+Usage (small demo, 3 documents):
     python rag.py ingest              # build the local index from documents/
     python rag.py ask "some question" # retrieve + generate an answer
+
+Usage (hybrid engine at scale, see hybridrag/ and the README):
+    python rag.py build-rfc CORPUS_DIR [--index DIR] [--limit N]   # index the RFC series
+    python rag.py search "question" [--mode hybrid+rerank|hybrid|keyword|meaning] [-k 5]
+    python rag.py answer "question" [--backend ollama|api]         # grounded answer or refusal
+    python rag.py find [--type T] [--from Y] [--to Y] [--month M] [--author NAME] [--wg WG] [--current]
+    python rag.py eval [--backend ollama|api]                      # trap-question test + retrieval benchmark
 
 Every answer opens with an AI disclosure (EU AI Act Art. 50): each `ask` run is its own
 conversation, so its first message says it is an AI. Set the text with AI_DISCLOSURE; it can
@@ -31,7 +38,7 @@ CHUNKS_PATH = INDEX_DIR / "chunks.json"
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 TOP_K = 4
 
-CLAUDE_MODEL = "claude-opus-5-5"
+AI_MODEL = "claude-opus-5-5"
 
 BUSINESS_NAME = os.environ.get("BUSINESS_NAME", "Orbitly")
 DEFAULT_AI_DISCLOSURE = "I'm an AI assistant for {business}."
@@ -133,7 +140,7 @@ def generate_answer(question: str, chunks: list[dict]) -> str:
     context = build_context(chunks)
 
     response = client.messages.create(
-        model=CLAUDE_MODEL,
+        model=AI_MODEL,
         max_tokens=1024,
         system=SYSTEM_PROMPT,
         messages=[
@@ -161,7 +168,17 @@ def ask(question: str, out=print, retrieve_fn=None, generate_fn=None):
     return answer
 
 
+HYBRID_COMMANDS = {"build-rfc", "search", "answer", "find", "eval"}
+
+
+def hybrid_main(argv):
+    from hybridrag import cli
+    return cli.main(argv)
+
+
 if __name__ == "__main__":
+    if len(sys.argv) >= 2 and sys.argv[1] in HYBRID_COMMANDS:
+        sys.exit(hybrid_main(sys.argv[1:]))
     if len(sys.argv) < 2:
         print(__doc__)
         sys.exit(1)

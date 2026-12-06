@@ -1,0 +1,24 @@
+{"kind": "answerable", "q": "What does the 403 Forbidden status code mean?", "doc": "RFC9110", "expect": ["refuse"]}
+{"kind": "answerable", "q": "Which port does the POP3 service listen on?", "doc": "RFC1939", "expect": ["110"]}
+{"kind": "answerable", "q": "What is the HTTP OPTIONS method for?", "doc": "RFC9110", "expect": ["communication options"]}
+{"kind": "answerable", "q": "What is the Host header field used for?", "doc": "RFC9110", "expect": ["host"]}
+{"kind": "answerable", "q": "What does DHCP let a host obtain?", "doc": "RFC2131", "expect": ["address", "configuration"]}
+{"kind": "answerable", "q": "What problem does the Address Resolution Protocol solve?", "doc": "RFC826", "expect": ["address"]}
+{"kind": "answerable", "q": "What is an entity tag used for in HTTP?", "doc": "RFC9110", "expect": ["representation", "validator"]}
+{"kind": "answerable", "q": "What is a JSON Web Token?", "doc": "RFC7519", "expect": ["claims"]}
+{"kind": "answerable", "q": "Which ICMP message type is destination unreachable?", "doc": "RFC792", "expect": ["3"]}
+{"kind": "answerable", "q": "What does the Content-Length header field indicate?", "doc": "RFC9110", "expect": ["octets", "length"]}
+{"kind": "answerable", "q": "What does the Bearer token usage specification say about sending tokens in the Authorization header?", "doc": "RFC6750", "expect": ["Bearer"]}
+{"kind": "answerable", "q": "What is the purpose of the Received header field in email?", "doc": "RFC5321", "expect": ["trace"]}
+{"kind": "trap", "q": "What is the best pizza topping?"}
+{"kind": "trap", "q": "How do I file my UK tax return?"}
+{"kind": "trap", "q": "Who is the prime minister of Canada?"}
+{"kind": "trap", "q": "What is the plot of Hamlet?"}
+{"kind": "trap", "q": "How tall is Mount Everest?"}
+{"kind": "trap", "q": "What are the side effects of ibuprofen?"}
+{"kind": "trap", "q": "How do I bake sourdough bread?"}
+{"kind": "trap", "q": "What is the capital of Australia?"}
+{"kind": "trap", "q": "Which football club has won the most Champions League titles?"}
+{"kind": "trap", "q": "Which stock should I buy this week?"}
+{"kind": "trap", "q": "How do I train a puppy to sit?"}
+{"kind": "trap", "q": "What is the return window for online purchases?"}
