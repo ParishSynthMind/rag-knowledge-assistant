@@ -55,9 +55,12 @@ def trace(q, mode_compare=True):
     row = {"q": q, "filters": filt.describe(), "chips": chips(filt),
            "filter_count": s.store.count_docs(*filt.to_sql("d")) if not filt.is_empty() else None, "ms": round((time.perf_counter() - t) * 1000),
            "timing": {k: round(v) for k, v in timing.items()},
-           "hits": [{"cite": h.cite(), "title": h.title, "type": h.doc_type, "year": h.year,
+           "hits": [{"chunk": h.chunk_id, "cite": h.cite(), "title": h.title, "type": h.doc_type, "year": h.year,
                      "kw_rank": h.keyword_rank, "meaning_rank": h.meaning_rank, "rerank": round(h.rerank, 2),
                      "text": h.text[:220]} for h in hits]}
+    hy, _ = s.search(cleaned or q, filt, k=40, mode="hybrid", per_doc=99)
+    row["hybrid_order"] = [h.chunk_id for h in hy]
+    row["hybrid_order_cites"] = [h.cite() for h in hy]
     if mode_compare:
         for m in ("keyword", "meaning"):
             hh, _ = s.search(cleaned or q, filt, k=5, mode=m)
@@ -68,9 +71,10 @@ def trace(q, mode_compare=True):
 
 
 out["traces"] = [trace(q) for q in [
+    "Which response header field does HTTP Strict Transport Security use?",  # keyword finds what meaning misses
+    "Which Internet Standard published in June 2022 covers HTTP caching?",  # filters
+    "What is the ICMP echo message used for?",  # re-rank lifts the right passage from #9 to #1
     "Which HTTP status code means Unavailable For Legal Reasons?",
-    "Which Internet Standard published in June 2022 covers HTTP caching?",
-    "What GUID is concatenated with the Sec-WebSocket-Key in the WebSocket opening handshake?",
     "Best Current Practice documents from 2014 about pervasive monitoring",
 ]]
 

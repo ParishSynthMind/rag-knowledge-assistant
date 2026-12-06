@@ -8,149 +8,84 @@
   },
   "sources_meta": [
     {
-      "file": "rfc343.txt",
-      "type": "Unknown",
-      "year": 1972
-    },
-    {
-      "file": "rfc8882.txt",
-      "type": "Informational",
-      "year": 2020
-    },
-    {
-      "file": "rfc5069.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc8668.txt",
-      "type": "Proposed Standard",
-      "year": 2019
-    },
-    {
-      "file": "rfc4684.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc966.txt",
-      "type": "Unknown",
-      "year": 1985
-    },
-    {
-      "file": "rfc1731.txt",
-      "type": "Proposed Standard",
-      "year": 1994
-    },
-    {
-      "file": "rfc165.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc1634.txt",
+      "file": "rfc1737.txt",
       "type": "Informational",
       "year": 1994
     },
     {
-      "file": "rfc1337.txt",
+      "file": "rfc6163.txt",
       "type": "Informational",
-      "year": 1992
+      "year": 2011
     },
     {
-      "file": "rfc4591.txt",
+      "file": "rfc4501.txt",
       "type": "Proposed Standard",
       "year": 2006
     },
     {
-      "file": "rfc7682.txt",
+      "file": "rfc6717.txt",
       "type": "Informational",
-      "year": 2015
+      "year": 2012
     },
     {
-      "file": "rfc4782.txt",
-      "type": "Experimental",
-      "year": 2007
-    },
-    {
-      "file": "rfc3882.txt",
+      "file": "rfc5402.txt",
       "type": "Informational",
-      "year": 2004
+      "year": 2010
     },
     {
-      "file": "rfc447.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc2402.txt",
-      "type": "Proposed Standard",
-      "year": 1998
-    },
-    {
-      "file": "rfc328.txt",
-      "type": "Unknown",
-      "year": 1972
-    },
-    {
-      "file": "rfc5449.txt",
-      "type": "Experimental",
-      "year": 2009
-    },
-    {
-      "file": "rfc388.txt",
-      "type": "Unknown",
-      "year": 1972
-    },
-    {
-      "file": "rfc3123.txt",
-      "type": "Experimental",
-      "year": 2001
-    },
-    {
-      "file": "rfc9426.txt",
-      "type": "Informational",
-      "year": 2023
-    },
-    {
-      "file": "rfc7995.txt",
-      "type": "Informational",
-      "year": 2016
-    },
-    {
-      "file": "rfc9532.txt",
-      "type": "Proposed Standard",
-      "year": 2024
-    },
-    {
-      "file": "rfc5681.txt",
-      "type": "Draft Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc1859.txt",
+      "file": "rfc1842.txt",
       "type": "Informational",
       "year": 1995
     },
     {
-      "file": "rfc4006.txt",
+      "file": "rfc9597.txt",
       "type": "Proposed Standard",
-      "year": 2005
+      "year": 2024
     },
     {
-      "file": "rfc9119.txt",
+      "file": "rfc7616.txt",
+      "type": "Proposed Standard",
+      "year": 2015
+    },
+    {
+      "file": "rfc8557.txt",
       "type": "Informational",
-      "year": 2021
+      "year": 2019
     },
     {
-      "file": "rfc3730.txt",
+      "file": "rfc9445.txt",
+      "type": "Proposed Standard",
+      "year": 2023
+    },
+    {
+      "file": "rfc4617.txt",
+      "type": "Informational",
+      "year": 2006
+    },
+    {
+      "file": "rfc2137.txt",
+      "type": "Proposed Standard",
+      "year": 1997
+    },
+    {
+      "file": "rfc3877.txt",
       "type": "Proposed Standard",
       "year": 2004
     },
     {
-      "file": "rfc7718.txt",
+      "file": "rfc6545.txt",
       "type": "Proposed Standard",
-      "year": 2015
+      "year": 2012
+    },
+    {
+      "file": "rfc1978.txt",
+      "type": "Informational",
+      "year": 1996
+    },
+    {
+      "file": "rfc4844.txt",
+      "type": "Informational",
+      "year": 2007
     },
     {
       "file": "rfc8272.txt",
@@ -158,329 +93,259 @@
       "year": 2017
     },
     {
-      "file": "rfc1274.txt",
+      "file": "rfc8696.txt",
       "type": "Proposed Standard",
-      "year": 1991
+      "year": 2019
     },
     {
-      "file": "rfc2714.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc9773.txt",
+      "file": "rfc6933.txt",
       "type": "Proposed Standard",
-      "year": 2025
+      "year": 2013
     },
     {
-      "file": "rfc7426.txt",
-      "type": "Informational",
-      "year": 2015
-    },
-    {
-      "file": "rfc7948.txt",
-      "type": "Informational",
-      "year": 2016
-    },
-    {
-      "file": "rfc9886.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc5846.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc1240.txt",
-      "type": "Historic",
-      "year": 1991
-    },
-    {
-      "file": "rfc5955.txt",
-      "type": "Informational",
-      "year": 2010
-    },
-    {
-      "file": "rfc6374.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc1750.txt",
-      "type": "Informational",
-      "year": 1994
-    },
-    {
-      "file": "rfc5032.txt",
-      "type": "Proposed Standard",
-      "year": 2007
-    },
-    {
-      "file": "rfc6296.txt",
-      "type": "Experimental",
-      "year": 2011
-    },
-    {
-      "file": "rfc8478.txt",
+      "file": "rfc8324.txt",
       "type": "Informational",
       "year": 2018
     },
     {
-      "file": "rfc3331.txt",
+      "file": "rfc8377.txt",
+      "type": "Proposed Standard",
+      "year": 2018
+    },
+    {
+      "file": "rfc8124.txt",
+      "type": "Proposed Standard",
+      "year": 2017
+    },
+    {
+      "file": "rfc9479.txt",
+      "type": "Proposed Standard",
+      "year": 2023
+    },
+    {
+      "file": "rfc8791.txt",
+      "type": "Proposed Standard",
+      "year": 2020
+    },
+    {
+      "file": "rfc4890.txt",
+      "type": "Informational",
+      "year": 2007
+    },
+    {
+      "file": "rfc6386.txt",
+      "type": "Informational",
+      "year": 2011
+    },
+    {
+      "file": "rfc3163.txt",
+      "type": "Experimental",
+      "year": 2001
+    },
+    {
+      "file": "rfc4154.txt",
+      "type": "Informational",
+      "year": 2005
+    },
+    {
+      "file": "rfc6197.txt",
+      "type": "Experimental",
+      "year": 2011
+    },
+    {
+      "file": "rfc6588.txt",
+      "type": "Informational",
+      "year": 2012
+    },
+    {
+      "file": "rfc3241.txt",
       "type": "Proposed Standard",
       "year": 2002
     },
     {
-      "file": "rfc426.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc6348.txt",
-      "type": "Historic",
-      "year": 2011
-    },
-    {
-      "file": "rfc9122.txt",
-      "type": "Proposed Standard",
-      "year": 2023
-    },
-    {
-      "file": "rfc1529.txt",
+      "file": "rfc4263.txt",
       "type": "Informational",
-      "year": 1993
-    },
-    {
-      "file": "rfc9340.txt",
-      "type": "Informational",
-      "year": 2023
-    },
-    {
-      "file": "rfc851.txt",
-      "type": "Unknown",
-      "year": 1983
-    },
-    {
-      "file": "rfc2547.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc1923.txt",
-      "type": "Informational",
-      "year": 1996
-    },
-    {
-      "file": "rfc454.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc3915.txt",
-      "type": "Proposed Standard",
-      "year": 2004
-    },
-    {
-      "file": "rfc643.txt",
-      "type": "Unknown",
-      "year": 1974
-    },
-    {
-      "file": "rfc9681.txt",
-      "type": "Experimental",
-      "year": 2024
-    },
-    {
-      "file": "rfc7422.txt",
-      "type": "Informational",
-      "year": 2014
-    },
-    {
-      "file": "rfc2393.txt",
-      "type": "Proposed Standard",
-      "year": 1998
-    },
-    {
-      "file": "rfc2321.txt",
-      "type": "Informational",
-      "year": 1998
-    },
-    {
-      "file": "rfc6798.txt",
-      "type": "Proposed Standard",
-      "year": 2012
-    },
-    {
-      "file": "rfc913.txt",
-      "type": "Historic",
-      "year": 1984
-    },
-    {
-      "file": "rfc6319.txt",
-      "type": "Informational",
-      "year": 2011
-    },
-    {
-      "file": "rfc5296.txt",
-      "type": "Proposed Standard",
-      "year": 2008
-    },
-    {
-      "file": "rfc970.txt",
-      "type": "Unknown",
-      "year": 1985
-    },
-    {
-      "file": "rfc8730.txt",
-      "type": "Informational",
-      "year": 2020
-    },
-    {
-      "file": "rfc5852.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc9983.txt",
-      "type": "Proposed Standard",
-      "year": 2026
-    },
-    {
-      "file": "rfc5205.txt",
-      "type": "Experimental",
-      "year": 2008
-    },
-    {
-      "file": "rfc134.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc4481.txt",
-      "type": "Proposed Standard",
       "year": 2006
     },
     {
-      "file": "rfc8031.txt",
-      "type": "Proposed Standard",
-      "year": 2016
-    },
-    {
-      "file": "rfc5634.txt",
-      "type": "Experimental",
-      "year": 2009
-    },
-    {
-      "file": "rfc3127.txt",
-      "type": "Informational",
-      "year": 2001
-    },
-    {
-      "file": "rfc9517.txt",
-      "type": "Informational",
-      "year": 2024
-    },
-    {
-      "file": "rfc7983.txt",
-      "type": "Proposed Standard",
-      "year": 2016
-    },
-    {
-      "file": "rfc9128.txt",
-      "type": "Proposed Standard",
-      "year": 2022
-    },
-    {
-      "file": "rfc3858.txt",
-      "type": "Proposed Standard",
-      "year": 2004
-    },
-    {
-      "file": "rfc6887.txt",
-      "type": "Proposed Standard",
-      "year": 2013
-    },
-    {
-      "file": "rfc437.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc9705.txt",
+      "file": "rfc9795.txt",
       "type": "Proposed Standard",
       "year": 2025
     },
     {
-      "file": "rfc7191.txt",
+      "file": "rfc4419.txt",
       "type": "Proposed Standard",
-      "year": 2014
+      "year": 2006
     },
     {
-      "file": "rfc5323.txt",
-      "type": "Proposed Standard",
-      "year": 2008
-    },
-    {
-      "file": "rfc7283.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc8961.txt",
-      "type": "Best Current Practice",
-      "year": 2020
-    },
-    {
-      "file": "rfc3788.txt",
-      "type": "Proposed Standard",
-      "year": 2004
-    },
-    {
-      "file": "rfc8376.txt",
-      "type": "Informational",
-      "year": 2018
-    },
-    {
-      "file": "rfc2558.txt",
-      "type": "Proposed Standard",
-      "year": 1999
-    },
-    {
-      "file": "rfc8855.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc1116.txt",
-      "type": "Proposed Standard",
-      "year": 1989
-    },
-    {
-      "file": "rfc5404.txt",
-      "type": "Proposed Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc6961.txt",
+      "file": "rfc6926.txt",
       "type": "Proposed Standard",
       "year": 2013
     },
     {
-      "file": "rfc9892.txt",
+      "file": "rfc4366.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc1584.txt",
+      "type": "Historic",
+      "year": 1994
+    },
+    {
+      "file": "rfc7903.txt",
+      "type": "Informational",
+      "year": 2016
+    },
+    {
+      "file": "rfc2905.txt",
+      "type": "Informational",
+      "year": 2000
+    },
+    {
+      "file": "rfc8986.txt",
+      "type": "Proposed Standard",
+      "year": 2021
+    },
+    {
+      "file": "rfc3422.txt",
+      "type": "Informational",
+      "year": 2002
+    },
+    {
+      "file": "rfc5180.txt",
+      "type": "Informational",
+      "year": 2008
+    },
+    {
+      "file": "rfc8866.txt",
+      "type": "Proposed Standard",
+      "year": 2021
+    },
+    {
+      "file": "rfc5727.txt",
+      "type": "Best Current Practice",
+      "year": 2010
+    },
+    {
+      "file": "rfc5440.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc3565.txt",
+      "type": "Proposed Standard",
+      "year": 2003
+    },
+    {
+      "file": "rfc7408.txt",
+      "type": "Proposed Standard",
+      "year": 2014
+    },
+    {
+      "file": "rfc5121.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc1727.txt",
+      "type": "Informational",
+      "year": 1994
+    },
+    {
+      "file": "rfc5269.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc2425.txt",
+      "type": "Proposed Standard",
+      "year": 1998
+    },
+    {
+      "file": "rfc9238.txt",
+      "type": "Informational",
+      "year": 2022
+    },
+    {
+      "file": "rfc4680.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc3720.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc9956.txt",
       "type": "Proposed Standard",
       "year": 2026
     },
     {
-      "file": "rfc873.txt",
-      "type": "Unknown",
-      "year": 1982
+      "file": "rfc1961.txt",
+      "type": "Proposed Standard",
+      "year": 1996
     },
     {
-      "file": "rfc7409.txt",
+      "file": "rfc867.txt",
+      "type": "Internet Standard",
+      "year": 1983
+    },
+    {
+      "file": "rfc5548.txt",
+      "type": "Informational",
+      "year": 2009
+    },
+    {
+      "file": "rfc6824.txt",
       "type": "Experimental",
-      "year": 2014
+      "year": 2013
+    },
+    {
+      "file": "rfc6201.txt",
+      "type": "Informational",
+      "year": 2011
+    },
+    {
+      "file": "rfc5789.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc5165.txt",
+      "type": "Informational",
+      "year": 2008
+    },
+    {
+      "file": "rfc6195.txt",
+      "type": "Best Current Practice",
+      "year": 2011
+    },
+    {
+      "file": "rfc6896.txt",
+      "type": "Informational",
+      "year": 2013
+    },
+    {
+      "file": "rfc4477.txt",
+      "type": "Informational",
+      "year": 2006
+    },
+    {
+      "file": "rfc3995.txt",
+      "type": "Proposed Standard",
+      "year": 2005
+    },
+    {
+      "file": "rfc3091.txt",
+      "type": "Informational",
+      "year": 2001
+    },
+    {
+      "file": "rfc4266.txt",
+      "type": "Proposed Standard",
+      "year": 2005
     },
     {
       "file": "rfc6186.txt",
@@ -488,259 +353,44 @@
       "year": 2011
     },
     {
-      "file": "rfc2322.txt",
-      "type": "Informational",
-      "year": 1998
-    },
-    {
-      "file": "rfc2060.txt",
-      "type": "Proposed Standard",
-      "year": 1996
-    },
-    {
-      "file": "rfc2573.txt",
-      "type": "Draft Standard",
-      "year": 1999
-    },
-    {
-      "file": "rfc7809.txt",
-      "type": "Proposed Standard",
-      "year": 2016
-    },
-    {
-      "file": "rfc8591.txt",
-      "type": "Proposed Standard",
-      "year": 2019
-    },
-    {
-      "file": "rfc6460.txt",
-      "type": "Historic",
-      "year": 2012
-    },
-    {
-      "file": "rfc2033.txt",
-      "type": "Informational",
-      "year": 1996
-    },
-    {
-      "file": "rfc9652.txt",
-      "type": "Proposed Standard",
-      "year": 2024
-    },
-    {
-      "file": "rfc5398.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc3294.txt",
-      "type": "Informational",
-      "year": 2002
-    },
-    {
-      "file": "rfc411.txt",
-      "type": "Unknown",
-      "year": 1972
-    },
-    {
-      "file": "rfc5946.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc4732.txt",
-      "type": "Informational",
-      "year": 2006
-    },
-    {
-      "file": "rfc1199.txt",
-      "type": "Informational",
-      "year": 1991
-    },
-    {
-      "file": "rfc5759.txt",
-      "type": "Historic",
-      "year": 2010
-    },
-    {
-      "file": "rfc5526.txt",
-      "type": "Informational",
-      "year": 2009
-    },
-    {
-      "file": "rfc2037.txt",
-      "type": "Proposed Standard",
-      "year": 1996
-    },
-    {
-      "file": "rfc6693.txt",
-      "type": "Experimental",
-      "year": 2012
-    },
-    {
-      "file": "rfc8127.txt",
-      "type": "Proposed Standard",
-      "year": 2017
-    },
-    {
-      "file": "rfc8125.txt",
-      "type": "Informational",
-      "year": 2017
-    },
-    {
-      "file": "rfc4740.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc9576.txt",
+      "file": "rfc9564.txt",
       "type": "Informational",
       "year": 2024
     },
     {
-      "file": "rfc8781.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc5525.txt",
-      "type": "Experimental",
-      "year": 2009
-    },
-    {
-      "file": "rfc7863.txt",
-      "type": "Proposed Standard",
-      "year": 2016
-    },
-    {
-      "file": "rfc8366.txt",
-      "type": "Proposed Standard",
-      "year": 2018
-    },
-    {
-      "file": "rfc4538.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc3738.txt",
-      "type": "Experimental",
-      "year": 2004
-    },
-    {
-      "file": "rfc5072.txt",
-      "type": "Draft Standard",
-      "year": 2007
-    },
-    {
-      "file": "rfc1538.txt",
-      "type": "Informational",
-      "year": 1993
-    },
-    {
-      "file": "rfc1687.txt",
-      "type": "Informational",
-      "year": 1994
-    },
-    {
-      "file": "rfc9957.txt",
-      "type": "Informational",
-      "year": 2026
-    },
-    {
-      "file": "rfc620.txt",
+      "file": "rfc240.txt",
       "type": "Unknown",
-      "year": 1974
+      "year": 1971
     },
     {
-      "file": "rfc8070.txt",
-      "type": "Proposed Standard",
-      "year": 2017
-    },
-    {
-      "file": "rfc9929.txt",
-      "type": "Proposed Standard",
-      "year": 2026
-    },
-    {
-      "file": "rfc8608.txt",
-      "type": "Proposed Standard",
-      "year": 2019
-    },
-    {
-      "file": "rfc8304.txt",
+      "file": "rfc8411.txt",
       "type": "Informational",
       "year": 2018
     },
     {
-      "file": "rfc5213.txt",
-      "type": "Proposed Standard",
-      "year": 2008
+      "file": "rfc1138.txt",
+      "type": "Experimental",
+      "year": 1989
     },
     {
-      "file": "rfc9857.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc3303.txt",
+      "file": "rfc6252.txt",
       "type": "Informational",
-      "year": 2002
+      "year": 2011
     },
     {
-      "file": "rfc9911.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc9257.txt",
+      "file": "rfc9400.txt",
       "type": "Informational",
-      "year": 2022
+      "year": 2023
     },
     {
-      "file": "rfc8088.txt",
+      "file": "rfc6152.txt",
+      "type": "Internet Standard",
+      "year": 2011
+    },
+    {
+      "file": "rfc7995.txt",
       "type": "Informational",
-      "year": 2017
-    },
-    {
-      "file": "rfc6862.txt",
-      "type": "Informational",
-      "year": 2013
-    },
-    {
-      "file": "rfc7531.txt",
-      "type": "Proposed Standard",
-      "year": 2015
-    },
-    {
-      "file": "rfc5164.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc4077.txt",
-      "type": "Proposed Standard",
-      "year": 2005
-    },
-    {
-      "file": "rfc3866.txt",
-      "type": "Proposed Standard",
-      "year": 2004
-    },
-    {
-      "file": "rfc2517.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc3083.txt",
-      "type": "Informational",
-      "year": 2001
-    },
-    {
-      "file": "rfc7685.txt",
-      "type": "Proposed Standard",
-      "year": 2015
+      "year": 2016
     },
     {
       "file": "rfc2298.txt",
@@ -748,284 +398,59 @@
       "year": 1998
     },
     {
-      "file": "rfc5544.txt",
-      "type": "Informational",
-      "year": 2010
+      "file": "rfc2305.txt",
+      "type": "Proposed Standard",
+      "year": 1998
     },
     {
-      "file": "rfc9586.txt",
+      "file": "rfc7901.txt",
       "type": "Experimental",
-      "year": 2024
+      "year": 2016
     },
     {
-      "file": "rfc8344.txt",
-      "type": "Proposed Standard",
-      "year": 2018
+      "file": "rfc1534.txt",
+      "type": "Draft Standard",
+      "year": 1993
     },
     {
-      "file": "rfc7693.txt",
-      "type": "Informational",
-      "year": 2015
-    },
-    {
-      "file": "rfc4296.txt",
-      "type": "Informational",
-      "year": 2005
-    },
-    {
-      "file": "rfc5067.txt",
-      "type": "Informational",
-      "year": 2007
-    },
-    {
-      "file": "rfc4103.txt",
-      "type": "Proposed Standard",
-      "year": 2005
-    },
-    {
-      "file": "rfc6066.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc7555.txt",
-      "type": "Proposed Standard",
-      "year": 2015
-    },
-    {
-      "file": "rfc8845.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc584.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc3483.txt",
-      "type": "Informational",
-      "year": 2003
-    },
-    {
-      "file": "rfc1228.txt",
-      "type": "Experimental",
-      "year": 1991
-    },
-    {
-      "file": "rfc6121.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc6457.txt",
-      "type": "Informational",
-      "year": 2011
-    },
-    {
-      "file": "rfc6438.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc2757.txt",
-      "type": "Informational",
-      "year": 2000
-    },
-    {
-      "file": "rfc3941.txt",
-      "type": "Experimental",
-      "year": 2004
-    },
-    {
-      "file": "rfc100.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc2695.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc8569.txt",
-      "type": "Experimental",
-      "year": 2019
-    },
-    {
-      "file": "rfc2746.txt",
-      "type": "Proposed Standard",
-      "year": 2000
-    },
-    {
-      "file": "rfc9702.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc5641.txt",
-      "type": "Proposed Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc1370.txt",
-      "type": "Historic",
-      "year": 1992
-    },
-    {
-      "file": "rfc7313.txt",
+      "file": "rfc7173.txt",
       "type": "Proposed Standard",
       "year": 2014
     },
     {
-      "file": "rfc8362.txt",
+      "file": "rfc5929.txt",
       "type": "Proposed Standard",
-      "year": 2018
+      "year": 2010
     },
     {
-      "file": "rfc8060.txt",
-      "type": "Experimental",
-      "year": 2017
-    },
-    {
-      "file": "rfc10070.txt",
-      "type": "Proposed Standard",
-      "year": 2026
-    },
-    {
-      "file": "rfc1129.txt",
+      "file": "rfc9732.txt",
       "type": "Informational",
-      "year": 1989
+      "year": 2025
     },
     {
-      "file": "rfc6624.txt",
+      "file": "rfc8619.txt",
+      "type": "Proposed Standard",
+      "year": 2019
+    },
+    {
+      "file": "rfc890.txt",
+      "type": "Unknown",
+      "year": 1984
+    },
+    {
+      "file": "rfc9216.txt",
+      "type": "Informational",
+      "year": 2022
+    },
+    {
+      "file": "rfc6659.txt",
       "type": "Informational",
       "year": 2012
     },
     {
-      "file": "rfc2270.txt",
-      "type": "Informational",
-      "year": 1998
-    },
-    {
-      "file": "rfc8261.txt",
-      "type": "Proposed Standard",
-      "year": 2017
-    },
-    {
-      "file": "rfc7325.txt",
-      "type": "Informational",
-      "year": 2014
-    },
-    {
-      "file": "rfc146.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc6117.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc3570.txt",
-      "type": "Informational",
-      "year": 2003
-    },
-    {
-      "file": "rfc9506.txt",
-      "type": "Informational",
-      "year": 2023
-    },
-    {
-      "file": "rfc7914.txt",
-      "type": "Informational",
-      "year": 2016
-    },
-    {
-      "file": "rfc3297.txt",
-      "type": "Proposed Standard",
+      "file": "rfc3227.txt",
+      "type": "Best Current Practice",
       "year": 2002
-    },
-    {
-      "file": "rfc5201.txt",
-      "type": "Experimental",
-      "year": 2008
-    },
-    {
-      "file": "rfc5174.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc5714.txt",
-      "type": "Informational",
-      "year": 2010
-    },
-    {
-      "file": "rfc1741.txt",
-      "type": "Informational",
-      "year": 1994
-    },
-    {
-      "file": "rfc4944.txt",
-      "type": "Proposed Standard",
-      "year": 2007
-    },
-    {
-      "file": "rfc3914.txt",
-      "type": "Informational",
-      "year": 2004
-    },
-    {
-      "file": "rfc5742.txt",
-      "type": "Best Current Practice",
-      "year": 2009
-    },
-    {
-      "file": "rfc656.txt",
-      "type": "Historic",
-      "year": 1974
-    },
-    {
-      "file": "rfc4854.txt",
-      "type": "Informational",
-      "year": 2007
-    },
-    {
-      "file": "rfc104.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc4686.txt",
-      "type": "Informational",
-      "year": 2006
-    },
-    {
-      "file": "rfc1300.txt",
-      "type": "Informational",
-      "year": 1992
-    },
-    {
-      "file": "rfc5653.txt",
-      "type": "Proposed Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc3742.txt",
-      "type": "Experimental",
-      "year": 2004
-    },
-    {
-      "file": "rfc2277.txt",
-      "type": "Best Current Practice",
-      "year": 1998
-    },
-    {
-      "file": "rfc5953.txt",
-      "type": "Proposed Standard",
-      "year": 2010
     },
     {
       "file": "rfc2078.txt",
@@ -1033,489 +458,39 @@
       "year": 1997
     },
     {
-      "file": "rfc4480.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc5831.txt",
+      "file": "rfc2391.txt",
       "type": "Informational",
-      "year": 2010
+      "year": 1998
     },
     {
-      "file": "rfc7015.txt",
-      "type": "Proposed Standard",
-      "year": 2013
-    },
-    {
-      "file": "rfc4359.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc1239.txt",
-      "type": "Historic",
-      "year": 1991
-    },
-    {
-      "file": "rfc6011.txt",
+      "file": "rfc1186.txt",
       "type": "Informational",
-      "year": 2010
+      "year": 1990
     },
     {
-      "file": "rfc5830.txt",
-      "type": "Informational",
-      "year": 2010
-    },
-    {
-      "file": "rfc9510.txt",
-      "type": "Experimental",
-      "year": 2024
-    },
-    {
-      "file": "rfc5231.txt",
+      "file": "rfc2984.txt",
       "type": "Proposed Standard",
-      "year": 2008
-    },
-    {
-      "file": "rfc7016.txt",
-      "type": "Informational",
-      "year": 2013
-    },
-    {
-      "file": "rfc9739.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc8627.txt",
-      "type": "Proposed Standard",
-      "year": 2019
-    },
-    {
-      "file": "rfc2096.txt",
-      "type": "Proposed Standard",
-      "year": 1997
-    },
-    {
-      "file": "rfc576.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc4676.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc7153.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc5720.txt",
-      "type": "Informational",
-      "year": 2010
-    },
-    {
-      "file": "rfc1227.txt",
-      "type": "Historic",
-      "year": 1991
-    },
-    {
-      "file": "rfc8998.txt",
-      "type": "Informational",
-      "year": 2021
-    },
-    {
-      "file": "rfc2867.txt",
-      "type": "Informational",
       "year": 2000
     },
     {
-      "file": "rfc9046.txt",
+      "file": "rfc1320.txt",
+      "type": "Historic",
+      "year": 1992
+    },
+    {
+      "file": "rfc6394.txt",
       "type": "Informational",
-      "year": 2021
+      "year": 2011
     },
     {
-      "file": "rfc9457.txt",
-      "type": "Proposed Standard",
-      "year": 2023
-    },
-    {
-      "file": "rfc1698.txt",
+      "file": "rfc8453.txt",
       "type": "Informational",
-      "year": 1994
-    },
-    {
-      "file": "rfc8473.txt",
-      "type": "Proposed Standard",
       "year": 2018
     },
     {
-      "file": "rfc6376.txt",
-      "type": "Internet Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc1438.txt",
-      "type": "Informational",
-      "year": 1993
-    },
-    {
-      "file": "rfc3425.txt",
-      "type": "Proposed Standard",
-      "year": 2002
-    },
-    {
-      "file": "rfc2299.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc5259.txt",
-      "type": "Proposed Standard",
-      "year": 2008
-    },
-    {
-      "file": "rfc2398.txt",
-      "type": "Informational",
-      "year": 1998
-    },
-    {
-      "file": "rfc8849.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc5411.txt",
-      "type": "Informational",
-      "year": 2009
-    },
-    {
-      "file": "rfc6224.txt",
-      "type": "Informational",
-      "year": 2011
-    },
-    {
-      "file": "rfc3974.txt",
-      "type": "Informational",
-      "year": 2005
-    },
-    {
-      "file": "rfc7710.txt",
-      "type": "Proposed Standard",
-      "year": 2015
-    },
-    {
-      "file": "rfc8831.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc3976.txt",
-      "type": "Informational",
-      "year": 2005
-    },
-    {
-      "file": "rfc7394.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc8755.txt",
-      "type": "Informational",
-      "year": 2020
-    },
-    {
-      "file": "rfc6672.txt",
-      "type": "Proposed Standard",
-      "year": 2012
-    },
-    {
-      "file": "rfc6568.txt",
-      "type": "Informational",
-      "year": 2012
-    },
-    {
-      "file": "rfc4397.txt",
-      "type": "Informational",
-      "year": 2006
-    },
-    {
-      "file": "rfc6559.txt",
-      "type": "Experimental",
-      "year": 2012
-    },
-    {
-      "file": "rfc1478.txt",
-      "type": "Historic",
-      "year": 1993
-    },
-    {
-      "file": "rfc4571.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc8095.txt",
-      "type": "Informational",
-      "year": 2017
-    },
-    {
-      "file": "rfc1596.txt",
-      "type": "Proposed Standard",
-      "year": 1994
-    },
-    {
-      "file": "rfc6996.txt",
-      "type": "Best Current Practice",
-      "year": 2013
-    },
-    {
-      "file": "rfc6340.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc3977.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc4511.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc8189.txt",
-      "type": "Proposed Standard",
-      "year": 2017
-    },
-    {
-      "file": "rfc9728.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc4889.txt",
-      "type": "Informational",
-      "year": 2007
-    },
-    {
-      "file": "rfc9997.txt",
+      "file": "rfc10041.txt",
       "type": "Proposed Standard",
       "year": 2026
-    },
-    {
-      "file": "rfc1974.txt",
-      "type": "Informational",
-      "year": 1996
-    },
-    {
-      "file": "rfc5155.txt",
-      "type": "Proposed Standard",
-      "year": 2008
-    },
-    {
-      "file": "rfc9423.txt",
-      "type": "Informational",
-      "year": 2024
-    },
-    {
-      "file": "rfc5383.txt",
-      "type": "Best Current Practice",
-      "year": 2008
-    },
-    {
-      "file": "rfc8930.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc2440.txt",
-      "type": "Proposed Standard",
-      "year": 1998
-    },
-    {
-      "file": "rfc1473.txt",
-      "type": "Proposed Standard",
-      "year": 1993
-    },
-    {
-      "file": "rfc5958.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc1827.txt",
-      "type": "Proposed Standard",
-      "year": 1995
-    },
-    {
-      "file": "rfc6190.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc4385.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc1707.txt",
-      "type": "Historic",
-      "year": 1994
-    },
-    {
-      "file": "rfc1284.txt",
-      "type": "Proposed Standard",
-      "year": 1991
-    },
-    {
-      "file": "rfc1022.txt",
-      "type": "Unknown",
-      "year": 1987
-    },
-    {
-      "file": "rfc3096.txt",
-      "type": "Informational",
-      "year": 2001
-    },
-    {
-      "file": "rfc3968.txt",
-      "type": "Best Current Practice",
-      "year": 2004
-    },
-    {
-      "file": "rfc5221.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc5508.txt",
-      "type": "Best Current Practice",
-      "year": 2009
-    },
-    {
-      "file": "rfc1673.txt",
-      "type": "Informational",
-      "year": 1994
-    },
-    {
-      "file": "rfc9094.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc8055.txt",
-      "type": "Proposed Standard",
-      "year": 2017
-    },
-    {
-      "file": "rfc5577.txt",
-      "type": "Proposed Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc9307.txt",
-      "type": "Informational",
-      "year": 2022
-    },
-    {
-      "file": "rfc5785.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc4548.txt",
-      "type": "Proposed Standard",
-      "year": 2006
-    },
-    {
-      "file": "rfc2680.txt",
-      "type": "Proposed Standard",
-      "year": 1999
-    },
-    {
-      "file": "rfc7796.txt",
-      "type": "Proposed Standard",
-      "year": 2016
-    },
-    {
-      "file": "rfc9292.txt",
-      "type": "Proposed Standard",
-      "year": 2022
-    },
-    {
-      "file": "rfc7200.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc5933.txt",
-      "type": "Historic",
-      "year": 2010
-    },
-    {
-      "file": "rfc5110.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc8655.txt",
-      "type": "Proposed Standard",
-      "year": 2019
-    },
-    {
-      "file": "rfc4196.txt",
-      "type": "Proposed Standard",
-      "year": 2005
-    },
-    {
-      "file": "rfc8782.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc8875.txt",
-      "type": "Informational",
-      "year": 2020
-    },
-    {
-      "file": "rfc6016.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc2005.txt",
-      "type": "Proposed Standard",
-      "year": 1996
-    },
-    {
-      "file": "rfc5664.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc10083.txt",
-      "type": "Proposed Standard",
-      "year": 2026
-    },
-    {
-      "file": "rfc184.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc2466.txt",
-      "type": "Historic",
-      "year": 1998
-    },
-    {
-      "file": "rfc4377.txt",
-      "type": "Informational",
-      "year": 2006
     },
     {
       "file": "rfc6673.txt",
@@ -1523,474 +498,939 @@
       "year": 2012
     },
     {
-      "file": "rfc3027.txt",
-      "type": "Informational",
-      "year": 2001
-    },
-    {
-      "file": "rfc2524.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc7465.txt",
-      "type": "Proposed Standard",
-      "year": 2015
-    },
-    {
-      "file": "rfc6504.txt",
-      "type": "Informational",
-      "year": 2012
-    },
-    {
-      "file": "rfc941.txt",
+      "file": "rfc940.txt",
       "type": "Unknown",
       "year": 1985
     },
     {
-      "file": "rfc415.txt",
-      "type": "Unknown",
-      "year": 1972
-    },
-    {
-      "file": "rfc8656.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc9080.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc1236.txt",
-      "type": "Informational",
-      "year": 1991
-    },
-    {
-      "file": "rfc9915.txt",
-      "type": "Internet Standard",
-      "year": 2026
-    },
-    {
-      "file": "rfc5053.txt",
-      "type": "Proposed Standard",
-      "year": 2007
-    },
-    {
-      "file": "rfc60.txt",
-      "type": "Unknown",
-      "year": 1970
-    },
-    {
-      "file": "rfc4961.txt",
-      "type": "Best Current Practice",
-      "year": 2007
-    },
-    {
-      "file": "rfc1357.txt",
-      "type": "Informational",
-      "year": 1992
-    },
-    {
-      "file": "rfc7167.txt",
-      "type": "Informational",
-      "year": 2014
-    },
-    {
-      "file": "rfc8649.txt",
-      "type": "Informational",
-      "year": 2019
-    },
-    {
-      "file": "rfc9708.txt",
-      "type": "Proposed Standard",
-      "year": 2025
-    },
-    {
-      "file": "rfc1133.txt",
-      "type": "Informational",
-      "year": 1989
-    },
-    {
-      "file": "rfc1677.txt",
-      "type": "Informational",
-      "year": 1994
-    },
-    {
-      "file": "rfc5166.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc1598.txt",
-      "type": "Proposed Standard",
-      "year": 1994
-    },
-    {
-      "file": "rfc7287.txt",
-      "type": "Experimental",
-      "year": 2014
-    },
-    {
-      "file": "rfc4835.txt",
-      "type": "Proposed Standard",
-      "year": 2007
-    },
-    {
-      "file": "rfc9558.txt",
-      "type": "Informational",
-      "year": 2024
-    },
-    {
-      "file": "rfc3610.txt",
-      "type": "Informational",
-      "year": 2003
-    },
-    {
-      "file": "rfc2881.txt",
-      "type": "Informational",
-      "year": 2000
-    },
-    {
-      "file": "rfc6416.txt",
-      "type": "Proposed Standard",
-      "year": 2011
-    },
-    {
-      "file": "rfc7849.txt",
-      "type": "Informational",
-      "year": 2016
-    },
-    {
-      "file": "rfc8732.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc9536.txt",
-      "type": "Proposed Standard",
-      "year": 2024
-    },
-    {
-      "file": "rfc855.txt",
-      "type": "Internet Standard",
-      "year": 1983
-    },
-    {
-      "file": "rfc748.txt",
-      "type": "Unknown",
-      "year": 1978
-    },
-    {
-      "file": "rfc621.txt",
-      "type": "Unknown",
-      "year": 1974
-    },
-    {
-      "file": "rfc5096.txt",
-      "type": "Proposed Standard",
-      "year": 2007
-    },
-    {
-      "file": "rfc5470.txt",
-      "type": "Informational",
-      "year": 2009
-    },
-    {
-      "file": "rfc9104.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc3795.txt",
-      "type": "Informational",
-      "year": 2004
-    },
-    {
-      "file": "rfc5827.txt",
-      "type": "Experimental",
-      "year": 2010
-    },
-    {
-      "file": "rfc5779.txt",
-      "type": "Proposed Standard",
-      "year": 2010
-    },
-    {
-      "file": "rfc5833.txt",
-      "type": "Informational",
-      "year": 2010
-    },
-    {
-      "file": "rfc8908.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc1545.txt",
-      "type": "Experimental",
-      "year": 1993
-    },
-    {
-      "file": "rfc5305.txt",
-      "type": "Proposed Standard",
-      "year": 2008
-    },
-    {
-      "file": "rfc516.txt",
-      "type": "Unknown",
-      "year": 1973
-    },
-    {
-      "file": "rfc6544.txt",
-      "type": "Proposed Standard",
-      "year": 2012
-    },
-    {
-      "file": "rfc2017.txt",
-      "type": "Proposed Standard",
-      "year": 1996
-    },
-    {
-      "file": "rfc8379.txt",
-      "type": "Proposed Standard",
-      "year": 2018
-    },
-    {
-      "file": "rfc7570.txt",
-      "type": "Proposed Standard",
+      "file": "rfc7506.txt",
+      "type": "Historic",
       "year": 2015
     },
     {
-      "file": "rfc8400.txt",
-      "type": "Proposed Standard",
-      "year": 2018
-    },
-    {
-      "file": "rfc2861.txt",
+      "file": "rfc1078.txt",
       "type": "Historic",
-      "year": 2000
+      "year": 1988
     },
     {
-      "file": "rfc9099.txt",
-      "type": "Informational",
-      "year": 2021
-    },
-    {
-      "file": "rfc6219.txt",
-      "type": "Informational",
-      "year": 2011
-    },
-    {
-      "file": "rfc1672.txt",
-      "type": "Informational",
+      "file": "rfc1735.txt",
+      "type": "Experimental",
       "year": 1994
     },
     {
-      "file": "rfc6604.txt",
-      "type": "Proposed Standard",
-      "year": 2012
-    },
-    {
-      "file": "rfc893.txt",
-      "type": "Unknown",
-      "year": 1984
-    },
-    {
-      "file": "rfc647.txt",
-      "type": "Unknown",
-      "year": 1974
-    },
-    {
-      "file": "rfc6218.txt",
-      "type": "Informational",
-      "year": 2011
-    },
-    {
-      "file": "rfc9450.txt",
-      "type": "Informational",
-      "year": 2023
-    },
-    {
-      "file": "rfc4088.txt",
-      "type": "Proposed Standard",
-      "year": 2005
-    },
-    {
-      "file": "rfc7095.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc8459.txt",
-      "type": "Experimental",
-      "year": 2018
-    },
-    {
-      "file": "rfc9928.txt",
-      "type": "Proposed Standard",
-      "year": 2026
-    },
-    {
-      "file": "rfc4521.txt",
-      "type": "Best Current Practice",
-      "year": 2006
-    },
-    {
-      "file": "rfc2545.txt",
-      "type": "Proposed Standard",
-      "year": 1999
-    },
-    {
-      "file": "rfc8434.txt",
-      "type": "Proposed Standard",
-      "year": 2018
-    },
-    {
-      "file": "rfc1925.txt",
-      "type": "Informational",
-      "year": 1996
-    },
-    {
-      "file": "rfc5893.txt",
+      "file": "rfc5752.txt",
       "type": "Proposed Standard",
       "year": 2010
     },
     {
-      "file": "rfc107.txt",
-      "type": "Unknown",
-      "year": 1971
-    },
-    {
-      "file": "rfc928.txt",
-      "type": "Unknown",
-      "year": 1984
-    },
-    {
-      "file": "rfc5619.txt",
-      "type": "Proposed Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc1555.txt",
+      "file": "rfc2416.txt",
       "type": "Informational",
-      "year": 1993
+      "year": 1998
     },
     {
-      "file": "rfc8612.txt",
-      "type": "Informational",
-      "year": 2019
-    },
-    {
-      "file": "rfc2985.txt",
-      "type": "Informational",
-      "year": 2000
-    },
-    {
-      "file": "rfc3643.txt",
+      "file": "rfc6081.txt",
       "type": "Proposed Standard",
-      "year": 2003
+      "year": 2011
     },
     {
-      "file": "rfc2642.txt",
-      "type": "Informational",
-      "year": 1999
-    },
-    {
-      "file": "rfc7306.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc8760.txt",
-      "type": "Proposed Standard",
-      "year": 2020
-    },
-    {
-      "file": "rfc8283.txt",
-      "type": "Informational",
-      "year": 2017
-    },
-    {
-      "file": "rfc1139.txt",
-      "type": "Proposed Standard",
-      "year": 1990
-    },
-    {
-      "file": "rfc5207.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc4095.txt",
-      "type": "Proposed Standard",
-      "year": 2005
-    },
-    {
-      "file": "rfc5154.txt",
-      "type": "Informational",
-      "year": 2008
-    },
-    {
-      "file": "rfc5464.txt",
-      "type": "Proposed Standard",
-      "year": 2009
-    },
-    {
-      "file": "rfc7317.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc1475.txt",
-      "type": "Historic",
-      "year": 1993
-    },
-    {
-      "file": "rfc9022.txt",
-      "type": "Proposed Standard",
-      "year": 2021
-    },
-    {
-      "file": "rfc7201.txt",
-      "type": "Informational",
-      "year": 2014
-    },
-    {
-      "file": "rfc8038.txt",
-      "type": "Proposed Standard",
-      "year": 2017
-    },
-    {
-      "file": "rfc6671.txt",
-      "type": "Informational",
-      "year": 2012
-    },
-    {
-      "file": "rfc7180.txt",
-      "type": "Proposed Standard",
-      "year": 2014
-    },
-    {
-      "file": "rfc6909.txt",
-      "type": "Proposed Standard",
-      "year": 2013
-    },
-    {
-      "file": "rfc9193.txt",
+      "file": "rfc9129.txt",
       "type": "Proposed Standard",
       "year": 2022
     },
     {
-      "file": "rfc3260.txt",
+      "file": "rfc8357.txt",
+      "type": "Proposed Standard",
+      "year": 2018
+    },
+    {
+      "file": "rfc3180.txt",
+      "type": "Best Current Practice",
+      "year": 2001
+    },
+    {
+      "file": "rfc7719.txt",
+      "type": "Informational",
+      "year": 2015
+    },
+    {
+      "file": "rfc6493.txt",
+      "type": "Historic",
+      "year": 2012
+    },
+    {
+      "file": "rfc8183.txt",
+      "type": "Proposed Standard",
+      "year": 2017
+    },
+    {
+      "file": "rfc8063.txt",
+      "type": "Proposed Standard",
+      "year": 2017
+    },
+    {
+      "file": "rfc58.txt",
+      "type": "Unknown",
+      "year": 1970
+    },
+    {
+      "file": "rfc8256.txt",
+      "type": "Informational",
+      "year": 2017
+    },
+    {
+      "file": "rfc7261.txt",
+      "type": "Proposed Standard",
+      "year": 2014
+    },
+    {
+      "file": "rfc4047.txt",
+      "type": "Informational",
+      "year": 2005
+    },
+    {
+      "file": "rfc7770.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc6479.txt",
+      "type": "Informational",
+      "year": 2012
+    },
+    {
+      "file": "rfc9804.txt",
+      "type": "Informational",
+      "year": 2025
+    },
+    {
+      "file": "rfc7639.txt",
+      "type": "Proposed Standard",
+      "year": 2015
+    },
+    {
+      "file": "rfc1207.txt",
+      "type": "Informational",
+      "year": 1991
+    },
+    {
+      "file": "rfc2552.txt",
+      "type": "Informational",
+      "year": 1999
+    },
+    {
+      "file": "rfc9290.txt",
+      "type": "Proposed Standard",
+      "year": 2022
+    },
+    {
+      "file": "rfc2581.txt",
+      "type": "Proposed Standard",
+      "year": 1999
+    },
+    {
+      "file": "rfc2623.txt",
+      "type": "Proposed Standard",
+      "year": 1999
+    },
+    {
+      "file": "rfc3287.txt",
+      "type": "Proposed Standard",
+      "year": 2002
+    },
+    {
+      "file": "rfc9815.txt",
+      "type": "Proposed Standard",
+      "year": 2025
+    },
+    {
+      "file": "rfc4235.txt",
+      "type": "Proposed Standard",
+      "year": 2005
+    },
+    {
+      "file": "rfc8750.txt",
+      "type": "Proposed Standard",
+      "year": 2020
+    },
+    {
+      "file": "rfc6046.txt",
+      "type": "Informational",
+      "year": 2010
+    },
+    {
+      "file": "rfc4689.txt",
+      "type": "Informational",
+      "year": 2006
+    },
+    {
+      "file": "rfc3457.txt",
+      "type": "Informational",
+      "year": 2003
+    },
+    {
+      "file": "rfc5085.txt",
+      "type": "Proposed Standard",
+      "year": 2007
+    },
+    {
+      "file": "rfc1312.txt",
+      "type": "Experimental",
+      "year": 1992
+    },
+    {
+      "file": "rfc6567.txt",
+      "type": "Informational",
+      "year": 2012
+    },
+    {
+      "file": "rfc807.txt",
+      "type": "Unknown",
+      "year": 1982
+    },
+    {
+      "file": "rfc8163.txt",
+      "type": "Proposed Standard",
+      "year": 2017
+    },
+    {
+      "file": "rfc6483.txt",
+      "type": "Informational",
+      "year": 2012
+    },
+    {
+      "file": "rfc4093.txt",
+      "type": "Informational",
+      "year": 2005
+    },
+    {
+      "file": "rfc7403.txt",
+      "type": "Proposed Standard",
+      "year": 2014
+    },
+    {
+      "file": "rfc7310.txt",
+      "type": "Proposed Standard",
+      "year": 2014
+    },
+    {
+      "file": "rfc4842.txt",
+      "type": "Proposed Standard",
+      "year": 2007
+    },
+    {
+      "file": "rfc8364.txt",
+      "type": "Experimental",
+      "year": 2018
+    },
+    {
+      "file": "rfc3637.txt",
+      "type": "Proposed Standard",
+      "year": 2003
+    },
+    {
+      "file": "rfc6154.txt",
+      "type": "Proposed Standard",
+      "year": 2011
+    },
+    {
+      "file": "rfc6239.txt",
+      "type": "Historic",
+      "year": 2011
+    },
+    {
+      "file": "rfc637.txt",
+      "type": "Unknown",
+      "year": 1974
+    },
+    {
+      "file": "rfc7687.txt",
+      "type": "Informational",
+      "year": 2015
+    },
+    {
+      "file": "rfc1440.txt",
+      "type": "Experimental",
+      "year": 1993
+    },
+    {
+      "file": "rfc3189.txt",
+      "type": "Proposed Standard",
+      "year": 2002
+    },
+    {
+      "file": "rfc9665.txt",
+      "type": "Proposed Standard",
+      "year": 2025
+    },
+    {
+      "file": "rfc7358.txt",
+      "type": "Proposed Standard",
+      "year": 2014
+    },
+    {
+      "file": "rfc882.txt",
+      "type": "Unknown",
+      "year": 1983
+    },
+    {
+      "file": "rfc9683.txt",
+      "type": "Informational",
+      "year": 2024
+    },
+    {
+      "file": "rfc9228.txt",
+      "type": "Experimental",
+      "year": 2022
+    },
+    {
+      "file": "rfc8058.txt",
+      "type": "Proposed Standard",
+      "year": 2017
+    },
+    {
+      "file": "rfc5954.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc6776.txt",
+      "type": "Proposed Standard",
+      "year": 2012
+    },
+    {
+      "file": "rfc8160.txt",
+      "type": "Proposed Standard",
+      "year": 2017
+    },
+    {
+      "file": "rfc7949.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc6805.txt",
+      "type": "Informational",
+      "year": 2012
+    },
+    {
+      "file": "rfc8539.txt",
+      "type": "Proposed Standard",
+      "year": 2019
+    },
+    {
+      "file": "rfc1716.txt",
+      "type": "Informational",
+      "year": 1994
+    },
+    {
+      "file": "rfc2097.txt",
+      "type": "Proposed Standard",
+      "year": 1997
+    },
+    {
+      "file": "rfc3733.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc8004.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc2729.txt",
+      "type": "Informational",
+      "year": 1999
+    },
+    {
+      "file": "rfc6608.txt",
+      "type": "Proposed Standard",
+      "year": 2012
+    },
+    {
+      "file": "rfc2539.txt",
+      "type": "Proposed Standard",
+      "year": 1999
+    },
+    {
+      "file": "rfc1882.txt",
+      "type": "Informational",
+      "year": 1995
+    },
+    {
+      "file": "rfc9419.txt",
+      "type": "Informational",
+      "year": 2023
+    },
+    {
+      "file": "rfc1728.txt",
+      "type": "Informational",
+      "year": 1994
+    },
+    {
+      "file": "rfc7525.txt",
+      "type": "Best Current Practice",
+      "year": 2015
+    },
+    {
+      "file": "rfc9323.txt",
+      "type": "Proposed Standard",
+      "year": 2022
+    },
+    {
+      "file": "rfc3114.txt",
       "type": "Informational",
       "year": 2002
     },
     {
-      "file": "rfc5081.txt",
+      "file": "rfc9398.txt",
+      "type": "Proposed Standard",
+      "year": 2023
+    },
+    {
+      "file": "rfc6675.txt",
+      "type": "Proposed Standard",
+      "year": 2012
+    },
+    {
+      "file": "rfc3841.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc1777.txt",
+      "type": "Historic",
+      "year": 1995
+    },
+    {
+      "file": "rfc557.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc3739.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc1241.txt",
       "type": "Experimental",
-      "year": 2007
+      "year": 1991
+    },
+    {
+      "file": "rfc5267.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc9313.txt",
+      "type": "Informational",
+      "year": 2022
+    },
+    {
+      "file": "rfc1017.txt",
+      "type": "Unknown",
+      "year": 1987
+    },
+    {
+      "file": "rfc8668.txt",
+      "type": "Proposed Standard",
+      "year": 2019
+    },
+    {
+      "file": "rfc1330.txt",
+      "type": "Informational",
+      "year": 1992
+    },
+    {
+      "file": "rfc560.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc5588.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc3048.txt",
+      "type": "Informational",
+      "year": 2001
+    },
+    {
+      "file": "rfc695.txt",
+      "type": "Unknown",
+      "year": 1975
+    },
+    {
+      "file": "rfc8657.txt",
+      "type": "Proposed Standard",
+      "year": 2019
+    },
+    {
+      "file": "rfc3408.txt",
+      "type": "Proposed Standard",
+      "year": 2002
+    },
+    {
+      "file": "rfc2703.txt",
+      "type": "Informational",
+      "year": 1999
+    },
+    {
+      "file": "rfc856.txt",
+      "type": "Internet Standard",
+      "year": 1983
+    },
+    {
+      "file": "rfc8596.txt",
+      "type": "Informational",
+      "year": 2019
+    },
+    {
+      "file": "rfc9373.txt",
+      "type": "Proposed Standard",
+      "year": 2023
+    },
+    {
+      "file": "rfc7863.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc3149.txt",
+      "type": "Informational",
+      "year": 2001
+    },
+    {
+      "file": "rfc6341.txt",
+      "type": "Informational",
+      "year": 2011
+    },
+    {
+      "file": "rfc6579.txt",
+      "type": "Informational",
+      "year": 2012
+    },
+    {
+      "file": "rfc7963.txt",
+      "type": "Informational",
+      "year": 2016
+    },
+    {
+      "file": "rfc9180.txt",
+      "type": "Informational",
+      "year": 2022
+    },
+    {
+      "file": "rfc5437.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc5357.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc3143.txt",
+      "type": "Informational",
+      "year": 2001
+    },
+    {
+      "file": "rfc7254.txt",
+      "type": "Informational",
+      "year": 2014
+    },
+    {
+      "file": "rfc6409.txt",
+      "type": "Internet Standard",
+      "year": 2011
+    },
+    {
+      "file": "rfc2690.txt",
+      "type": "Informational",
+      "year": 1999
+    },
+    {
+      "file": "rfc1739.txt",
+      "type": "Informational",
+      "year": 1994
+    },
+    {
+      "file": "rfc2848.txt",
+      "type": "Proposed Standard",
+      "year": 2000
+    },
+    {
+      "file": "rfc8362.txt",
+      "type": "Proposed Standard",
+      "year": 2018
+    },
+    {
+      "file": "rfc3239.txt",
+      "type": "Informational",
+      "year": 2002
+    },
+    {
+      "file": "rfc5637.txt",
+      "type": "Informational",
+      "year": 2009
+    },
+    {
+      "file": "rfc66.txt",
+      "type": "Unknown",
+      "year": 1970
+    },
+    {
+      "file": "rfc3721.txt",
+      "type": "Informational",
+      "year": 2004
+    },
+    {
+      "file": "rfc7122.txt",
+      "type": "Experimental",
+      "year": 2014
+    },
+    {
+      "file": "rfc468.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc1789.txt",
+      "type": "Informational",
+      "year": 1995
+    },
+    {
+      "file": "rfc179.txt",
+      "type": "Unknown",
+      "year": 1971
+    },
+    {
+      "file": "rfc9749.txt",
+      "type": "Proposed Standard",
+      "year": 2025
+    },
+    {
+      "file": "rfc5578.txt",
+      "type": "Informational",
+      "year": 2010
+    },
+    {
+      "file": "rfc1032.txt",
+      "type": "Unknown",
+      "year": 1987
+    },
+    {
+      "file": "rfc6884.txt",
+      "type": "Proposed Standard",
+      "year": 2013
+    },
+    {
+      "file": "rfc1306.txt",
+      "type": "Informational",
+      "year": 1992
+    },
+    {
+      "file": "rfc8355.txt",
+      "type": "Informational",
+      "year": 2018
+    },
+    {
+      "file": "rfc5469.txt",
+      "type": "Historic",
+      "year": 2009
+    },
+    {
+      "file": "rfc3702.txt",
+      "type": "Informational",
+      "year": 2004
+    },
+    {
+      "file": "rfc3312.txt",
+      "type": "Proposed Standard",
+      "year": 2002
+    },
+    {
+      "file": "rfc1971.txt",
+      "type": "Proposed Standard",
+      "year": 1996
+    },
+    {
+      "file": "rfc396.txt",
+      "type": "Unknown",
+      "year": 1972
+    },
+    {
+      "file": "rfc10031.txt",
+      "type": "Proposed Standard",
+      "year": 2026
+    },
+    {
+      "file": "rfc6468.txt",
+      "type": "Proposed Standard",
+      "year": 2012
+    },
+    {
+      "file": "rfc167.txt",
+      "type": "Unknown",
+      "year": 1971
+    },
+    {
+      "file": "rfc8952.txt",
+      "type": "Informational",
+      "year": 2020
+    },
+    {
+      "file": "rfc3638.txt",
+      "type": "Informational",
+      "year": 2003
+    },
+    {
+      "file": "rfc864.txt",
+      "type": "Internet Standard",
+      "year": 1983
+    },
+    {
+      "file": "rfc8575.txt",
+      "type": "Proposed Standard",
+      "year": 2019
+    },
+    {
+      "file": "rfc140.txt",
+      "type": "Unknown",
+      "year": 1971
+    },
+    {
+      "file": "rfc6408.txt",
+      "type": "Proposed Standard",
+      "year": 2011
+    },
+    {
+      "file": "rfc511.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc5435.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc4639.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc139.txt",
+      "type": "Unknown",
+      "year": 1971
+    },
+    {
+      "file": "rfc2041.txt",
+      "type": "Informational",
+      "year": 1996
+    },
+    {
+      "file": "rfc7897.txt",
+      "type": "Experimental",
+      "year": 2016
+    },
+    {
+      "file": "rfc7593.txt",
+      "type": "Informational",
+      "year": 2015
+    },
+    {
+      "file": "rfc3030.txt",
+      "type": "Proposed Standard",
+      "year": 2000
+    },
+    {
+      "file": "rfc5942.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc7596.txt",
+      "type": "Proposed Standard",
+      "year": 2015
+    },
+    {
+      "file": "rfc5486.txt",
+      "type": "Informational",
+      "year": 2009
+    },
+    {
+      "file": "rfc3343.txt",
+      "type": "Historic",
+      "year": 2003
+    },
+    {
+      "file": "rfc5502.txt",
+      "type": "Informational",
+      "year": 2009
+    },
+    {
+      "file": "rfc3315.txt",
+      "type": "Proposed Standard",
+      "year": 2003
+    },
+    {
+      "file": "rfc5119.txt",
+      "type": "Informational",
+      "year": 2008
+    },
+    {
+      "file": "rfc7008.txt",
+      "type": "Informational",
+      "year": 2013
+    },
+    {
+      "file": "rfc6428.txt",
+      "type": "Proposed Standard",
+      "year": 2011
+    },
+    {
+      "file": "rfc2810.txt",
+      "type": "Informational",
+      "year": 2000
+    },
+    {
+      "file": "rfc4641.txt",
+      "type": "Informational",
+      "year": 2006
+    },
+    {
+      "file": "rfc7036.txt",
+      "type": "Informational",
+      "year": 2013
+    },
+    {
+      "file": "rfc9428.txt",
+      "type": "Proposed Standard",
+      "year": 2023
+    },
+    {
+      "file": "rfc3924.txt",
+      "type": "Informational",
+      "year": 2004
+    },
+    {
+      "file": "rfc1006.txt",
+      "type": "Internet Standard",
+      "year": 1987
+    },
+    {
+      "file": "rfc1378.txt",
+      "type": "Historic",
+      "year": 1992
+    },
+    {
+      "file": "rfc3473.txt",
+      "type": "Proposed Standard",
+      "year": 2003
+    },
+    {
+      "file": "rfc1487.txt",
+      "type": "Historic",
+      "year": 1993
+    },
+    {
+      "file": "rfc981.txt",
+      "type": "Unknown",
+      "year": 1986
+    },
+    {
+      "file": "rfc5804.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc6008.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc4470.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc2522.txt",
+      "type": "Experimental",
+      "year": 1999
+    },
+    {
+      "file": "rfc2498.txt",
+      "type": "Experimental",
+      "year": 1999
+    },
+    {
+      "file": "rfc5260.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc720.txt",
+      "type": "Unknown",
+      "year": 1976
+    },
+    {
+      "file": "rfc6937.txt",
+      "type": "Experimental",
+      "year": 2013
+    },
+    {
+      "file": "rfc4455.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc7299.txt",
+      "type": "Informational",
+      "year": 2014
+    },
+    {
+      "file": "rfc471.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc1011.txt",
+      "type": "Unknown",
+      "year": 1987
+    },
+    {
+      "file": "rfc1493.txt",
+      "type": "Draft Standard",
+      "year": 1993
+    },
+    {
+      "file": "rfc9895.txt",
+      "type": "Proposed Standard",
+      "year": 2026
+    },
+    {
+      "file": "rfc2450.txt",
+      "type": "Informational",
+      "year": 1998
+    },
+    {
+      "file": "rfc576.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc9622.txt",
+      "type": "Proposed Standard",
+      "year": 2025
+    },
+    {
+      "file": "rfc1915.txt",
+      "type": "Best Current Practice",
+      "year": 1996
     },
     {
       "file": "rfc5439.txt",
@@ -1998,14 +1438,574 @@
       "year": 2009
     },
     {
-      "file": "rfc3373.txt",
+      "file": "rfc4492.txt",
       "type": "Informational",
+      "year": 2006
+    },
+    {
+      "file": "rfc9119.txt",
+      "type": "Informational",
+      "year": 2021
+    },
+    {
+      "file": "rfc857.txt",
+      "type": "Internet Standard",
+      "year": 1983
+    },
+    {
+      "file": "rfc870.txt",
+      "type": "Historic",
+      "year": 1983
+    },
+    {
+      "file": "rfc2540.txt",
+      "type": "Experimental",
+      "year": 1999
+    },
+    {
+      "file": "rfc1520.txt",
+      "type": "Historic",
+      "year": 1993
+    },
+    {
+      "file": "rfc8711.txt",
+      "type": "Best Current Practice",
+      "year": 2020
+    },
+    {
+      "file": "rfc9524.txt",
+      "type": "Proposed Standard",
+      "year": 2024
+    },
+    {
+      "file": "rfc2221.txt",
+      "type": "Proposed Standard",
+      "year": 1997
+    },
+    {
+      "file": "rfc3737.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc3307.txt",
+      "type": "Proposed Standard",
       "year": 2002
     },
     {
-      "file": "rfc5997.txt",
+      "file": "rfc705.txt",
+      "type": "Unknown",
+      "year": 1975
+    },
+    {
+      "file": "rfc5522.txt",
       "type": "Informational",
+      "year": 2009
+    },
+    {
+      "file": "rfc3662.txt",
+      "type": "Informational",
+      "year": 2003
+    },
+    {
+      "file": "rfc1210.txt",
+      "type": "Informational",
+      "year": 1991
+    },
+    {
+      "file": "rfc3037.txt",
+      "type": "Informational",
+      "year": 2001
+    },
+    {
+      "file": "rfc4912.txt",
+      "type": "Experimental",
+      "year": 2007
+    },
+    {
+      "file": "rfc6105.txt",
+      "type": "Informational",
+      "year": 2011
+    },
+    {
+      "file": "rfc9149.txt",
+      "type": "Proposed Standard",
+      "year": 2022
+    },
+    {
+      "file": "rfc3596.txt",
+      "type": "Internet Standard",
+      "year": 2003
+    },
+    {
+      "file": "rfc4012.txt",
+      "type": "Proposed Standard",
+      "year": 2005
+    },
+    {
+      "file": "rfc8471.txt",
+      "type": "Proposed Standard",
+      "year": 2018
+    },
+    {
+      "file": "rfc842.txt",
+      "type": "Unknown",
+      "year": 1983
+    },
+    {
+      "file": "rfc959.txt",
+      "type": "Internet Standard",
+      "year": 1985
+    },
+    {
+      "file": "rfc7807.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc8971.txt",
+      "type": "Informational",
+      "year": 2020
+    },
+    {
+      "file": "rfc7604.txt",
+      "type": "Informational",
+      "year": 2015
+    },
+    {
+      "file": "rfc7686.txt",
+      "type": "Proposed Standard",
+      "year": 2015
+    },
+    {
+      "file": "rfc1590.txt",
+      "type": "Informational",
+      "year": 1994
+    },
+    {
+      "file": "rfc7278.txt",
+      "type": "Informational",
+      "year": 2014
+    },
+    {
+      "file": "rfc1781.txt",
+      "type": "Historic",
+      "year": 1995
+    },
+    {
+      "file": "rfc7051.txt",
+      "type": "Informational",
+      "year": 2013
+    },
+    {
+      "file": "rfc6965.txt",
+      "type": "Informational",
+      "year": 2013
+    },
+    {
+      "file": "rfc8090.txt",
+      "type": "Informational",
+      "year": 2017
+    },
+    {
+      "file": "rfc5054.txt",
+      "type": "Informational",
+      "year": 2007
+    },
+    {
+      "file": "rfc36.txt",
+      "type": "Unknown",
+      "year": 1970
+    },
+    {
+      "file": "rfc3761.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc822.txt",
+      "type": "Internet Standard",
+      "year": 1982
+    },
+    {
+      "file": "rfc1572.txt",
+      "type": "Proposed Standard",
+      "year": 1994
+    },
+    {
+      "file": "rfc392.txt",
+      "type": "Unknown",
+      "year": 1972
+    },
+    {
+      "file": "rfc7862.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc4042.txt",
+      "type": "Informational",
+      "year": 2005
+    },
+    {
+      "file": "rfc4078.txt",
+      "type": "Informational",
+      "year": 2005
+    },
+    {
+      "file": "rfc4579.txt",
+      "type": "Best Current Practice",
+      "year": 2006
+    },
+    {
+      "file": "rfc2059.txt",
+      "type": "Informational",
+      "year": 1997
+    },
+    {
+      "file": "rfc1654.txt",
+      "type": "Proposed Standard",
+      "year": 1994
+    },
+    {
+      "file": "rfc5368.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc2722.txt",
+      "type": "Informational",
+      "year": 1999
+    },
+    {
+      "file": "rfc6209.txt",
+      "type": "Informational",
+      "year": 2011
+    },
+    {
+      "file": "rfc8003.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc9207.txt",
+      "type": "Proposed Standard",
+      "year": 2022
+    },
+    {
+      "file": "rfc2409.txt",
+      "type": "Historic",
+      "year": 1998
+    },
+    {
+      "file": "rfc9728.txt",
+      "type": "Proposed Standard",
+      "year": 2025
+    },
+    {
+      "file": "rfc3727.txt",
+      "type": "Proposed Standard",
+      "year": 2004
+    },
+    {
+      "file": "rfc918.txt",
+      "type": "Unknown",
+      "year": 1984
+    },
+    {
+      "file": "rfc6740.txt",
+      "type": "Experimental",
+      "year": 2012
+    },
+    {
+      "file": "rfc6052.txt",
+      "type": "Proposed Standard",
       "year": 2010
+    },
+    {
+      "file": "rfc5320.txt",
+      "type": "Experimental",
+      "year": 2010
+    },
+    {
+      "file": "rfc8461.txt",
+      "type": "Proposed Standard",
+      "year": 2018
+    },
+    {
+      "file": "rfc10002.txt",
+      "type": "Proposed Standard",
+      "year": 2026
+    },
+    {
+      "file": "rfc7847.txt",
+      "type": "Informational",
+      "year": 2016
+    },
+    {
+      "file": "rfc3715.txt",
+      "type": "Informational",
+      "year": 2004
+    },
+    {
+      "file": "rfc5676.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc3568.txt",
+      "type": "Informational",
+      "year": 2003
+    },
+    {
+      "file": "rfc7873.txt",
+      "type": "Proposed Standard",
+      "year": 2016
+    },
+    {
+      "file": "rfc5816.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc4563.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc38.txt",
+      "type": "Unknown",
+      "year": 1970
+    },
+    {
+      "file": "rfc7404.txt",
+      "type": "Informational",
+      "year": 2014
+    },
+    {
+      "file": "rfc7242.txt",
+      "type": "Experimental",
+      "year": 2014
+    },
+    {
+      "file": "rfc1387.txt",
+      "type": "Informational",
+      "year": 1993
+    },
+    {
+      "file": "rfc5303.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc8290.txt",
+      "type": "Experimental",
+      "year": 2018
+    },
+    {
+      "file": "rfc5251.txt",
+      "type": "Proposed Standard",
+      "year": 2008
+    },
+    {
+      "file": "rfc292.txt",
+      "type": "Unknown",
+      "year": 1972
+    },
+    {
+      "file": "rfc9521.txt",
+      "type": "Proposed Standard",
+      "year": 2024
+    },
+    {
+      "file": "rfc9616.txt",
+      "type": "Proposed Standard",
+      "year": 2024
+    },
+    {
+      "file": "rfc832.txt",
+      "type": "Unknown",
+      "year": 1982
+    },
+    {
+      "file": "rfc3002.txt",
+      "type": "Informational",
+      "year": 2000
+    },
+    {
+      "file": "rfc9209.txt",
+      "type": "Proposed Standard",
+      "year": 2022
+    },
+    {
+      "file": "rfc5670.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc2466.txt",
+      "type": "Historic",
+      "year": 1998
+    },
+    {
+      "file": "rfc5689.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc4762.txt",
+      "type": "Proposed Standard",
+      "year": 2007
+    },
+    {
+      "file": "rfc8701.txt",
+      "type": "Informational",
+      "year": 2020
+    },
+    {
+      "file": "rfc6032.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc2408.txt",
+      "type": "Historic",
+      "year": 1998
+    },
+    {
+      "file": "rfc8216.txt",
+      "type": "Informational",
+      "year": 2017
+    },
+    {
+      "file": "rfc1231.txt",
+      "type": "Proposed Standard",
+      "year": 1991
+    },
+    {
+      "file": "rfc1843.txt",
+      "type": "Informational",
+      "year": 1995
+    },
+    {
+      "file": "rfc9949.txt",
+      "type": "Informational",
+      "year": 2026
+    },
+    {
+      "file": "rfc4498.txt",
+      "type": "Experimental",
+      "year": 2006
+    },
+    {
+      "file": "rfc6376.txt",
+      "type": "Internet Standard",
+      "year": 2011
+    },
+    {
+      "file": "rfc9808.txt",
+      "type": "Proposed Standard",
+      "year": 2025
+    },
+    {
+      "file": "rfc7353.txt",
+      "type": "Informational",
+      "year": 2014
+    },
+    {
+      "file": "rfc4076.txt",
+      "type": "Informational",
+      "year": 2005
+    },
+    {
+      "file": "rfc5777.txt",
+      "type": "Proposed Standard",
+      "year": 2010
+    },
+    {
+      "file": "rfc369.txt",
+      "type": "Unknown",
+      "year": 1972
+    },
+    {
+      "file": "rfc2557.txt",
+      "type": "Proposed Standard",
+      "year": 1999
+    },
+    {
+      "file": "rfc759.txt",
+      "type": "Historic",
+      "year": 1980
+    },
+    {
+      "file": "rfc2206.txt",
+      "type": "Proposed Standard",
+      "year": 1997
+    },
+    {
+      "file": "rfc8283.txt",
+      "type": "Informational",
+      "year": 2017
+    },
+    {
+      "file": "rfc7502.txt",
+      "type": "Informational",
+      "year": 2015
+    },
+    {
+      "file": "rfc10042.txt",
+      "type": "Informational",
+      "year": 2026
+    },
+    {
+      "file": "rfc7212.txt",
+      "type": "Proposed Standard",
+      "year": 2014
+    },
+    {
+      "file": "rfc6897.txt",
+      "type": "Informational",
+      "year": 2013
+    },
+    {
+      "file": "rfc6491.txt",
+      "type": "Proposed Standard",
+      "year": 2012
+    },
+    {
+      "file": "rfc4733.txt",
+      "type": "Proposed Standard",
+      "year": 2006
+    },
+    {
+      "file": "rfc442.txt",
+      "type": "Unknown",
+      "year": 1973
+    },
+    {
+      "file": "rfc5627.txt",
+      "type": "Proposed Standard",
+      "year": 2009
+    },
+    {
+      "file": "rfc4277.txt",
+      "type": "Informational",
+      "year": 2006
+    },
+    {
+      "file": "rfc7024.txt",
+      "type": "Proposed Standard",
+      "year": 2013
+    },
+    {
+      "file": "rfc3937.txt",
+      "type": "Informational",
+      "year": 2004
+    },
+    {
+      "file": "rfc1920.txt",
+      "type": "Historic",
+      "year": 1996
     }
   ],
   "doc_types": {
@@ -2024,88 +2024,177 @@
   ],
   "traces": [
     {
-      "q": "Which HTTP status code means Unavailable For Legal Reasons?",
+      "q": "Which response header field does HTTP Strict Transport Security use?",
       "filters": "none",
       "chips": [],
       "filter_count": null,
-      "ms": 488,
+      "ms": 360,
       "timing": {
-        "keyword_ms": 186,
-        "meaning_ms": 21,
-        "rerank_ms": 275
+        "keyword_ms": 166,
+        "meaning_ms": 32,
+        "rerank_ms": 162
       },
       "hits": [
         {
-          "cite": "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
-          "title": "An HTTP Status Code to Report Legal Obstacles",
+          "chunk": 308900,
+          "cite": "RFC 6797 \u00a7 6.1 Strict-Transport-Security HTTP Response Header Field",
+          "title": "HTTP Strict Transport Security (HSTS)",
           "type": "PROPOSED STANDARD",
-          "year": 2016,
+          "year": 2012,
           "kw_rank": 2,
-          "meaning_rank": 8,
-          "rerank": 9.28,
-          "text": "it is possible that if the legal demands were removed, a request for the resource still might not succeed. Note that in many cases clients can still access the denied resource by using technical countermeasures such as a"
+          "meaning_rank": 34,
+          "rerank": 9.11,
+          "text": "The Strict-Transport-Security HTTP response header field (STS header field) indicates to a UA that it MUST enforce the HSTS Policy in regards to the host emitting the response message containing this header field. The AB"
         },
         {
-          "cite": "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
-          "title": "An HTTP Status Code to Report Legal Obstacles",
+          "chunk": 308911,
+          "cite": "RFC 6797 \u00a7 8.1 Strict-Transport-Security Response Header Field Processing",
+          "title": "HTTP Strict Transport Security (HSTS)",
           "type": "PROPOSED STANDARD",
-          "year": 2016,
+          "year": 2012,
           "kw_rank": 1,
-          "meaning_rank": 6,
-          "rerank": 8.99,
-          "text": "This status code indicates that the server is denying access to the resource as a consequence of a legal demand. The server in question might not be an origin server. This type of legal demand typically most directly aff"
+          "meaning_rank": 9,
+          "rerank": 8.58,
+          "text": "is not yet known. If a UA receives more than one STS header field in an HTTP response message over secure transport, then the UA MUST process only the first such header field. Otherwise: o If an HTTP response is received"
         },
         {
-          "cite": "RFC 9110 \u00a7 15.6.4 503 Service Unavailable",
-          "title": "HTTP Semantics",
-          "type": "INTERNET STANDARD",
-          "year": 2022,
-          "kw_rank": 24,
-          "meaning_rank": null,
-          "rerank": 5.42,
-          "text": "The 503 (Service Unavailable) status code indicates that the server is currently unable to handle the request due to a temporary overload or scheduled maintenance, which will likely be alleviated after some delay. The se"
+          "chunk": 74174,
+          "cite": "RFC 2310 \u00a7 5 Security Considerations",
+          "title": "The Safe Response Header Field",
+          "type": "HISTORIC",
+          "year": 1998,
+          "kw_rank": null,
+          "meaning_rank": 17,
+          "rerank": 5.52,
+          "text": "For a discussion of the security considerations connected to HTTP form submission, see [1]. The Safe header field introduces no new security risks. The use of GET requests for form submission has some security risks whic"
         },
         {
-          "cite": "RFC 8280 \u00a7 5.2.3.7 HTTP Status Code 451",
-          "title": "Research into Human Rights Protocol Considerations",
-          "type": "INFORMATIONAL",
-          "year": 2017,
-          "kw_rank": 23,
-          "meaning_rank": 47,
-          "rerank": 5.09,
-          "text": "like the \"Chilling Effects\" project that are crawling the Web to get an indication of censorship (IETF discussion on 451 -- author's field notes, March 2015). There was no outright objection during the Dallas meeting aga"
+          "chunk": 74167,
+          "cite": "RFC 2310 \u00a7 Abstract",
+          "title": "The Safe Response Header Field",
+          "type": "HISTORIC",
+          "year": 1998,
+          "kw_rank": null,
+          "meaning_rank": 3,
+          "rerank": 5.21,
+          "text": "This document defines a HTTP response header field called Safe, which can be used to indicate that repeating a HTTP request is safe. Such an indication will allow user agents to handle retries of some safe requests, in p"
         },
         {
-          "cite": "RFC 7231 \u00a7 6.6.4 503 Service Unavailable",
-          "title": "Hypertext Transfer Protocol (HTTP/1.1): Semantics and Content",
+          "chunk": 348129,
+          "cite": "RFC 7615 \u00a7 5 Security Considerations",
+          "title": "HTTP Authentication-Info and Proxy-Authentication-Info Response Header Fields",
           "type": "PROPOSED STANDARD",
-          "year": 2014,
-          "kw_rank": 25,
-          "meaning_rank": null,
-          "rerank": 5.03,
-          "text": "The 503 (Service Unavailable) status code indicates that the server is currently unable to handle the request due to a temporary overload or scheduled maintenance, which will likely be alleviated after some delay. The se"
+          "year": 2015,
+          "kw_rank": null,
+          "meaning_rank": 22,
+          "rerank": 4.66,
+          "text": "Adding information to HTTP responses that are sent over an unencrypted channel can affect security and privacy. The presence of the header fields alone indicates that HTTP authentication is in use. Additional information"
         }
       ],
+      "hybrid_order": [
+        308911,
+        308899,
+        308900,
+        308864,
+        308922,
+        308891,
+        308906,
+        308963,
+        308945,
+        74172,
+        57156,
+        308908,
+        74167,
+        74168,
+        308910,
+        90127,
+        308895,
+        62006,
+        308920,
+        74169,
+        308897,
+        308866,
+        176501,
+        74165,
+        308901,
+        424064,
+        74173,
+        308904,
+        176474,
+        308927,
+        329049,
+        308902,
+        74174,
+        308869,
+        308907,
+        176417,
+        308921,
+        176415,
+        308936,
+        348129
+      ],
+      "hybrid_order_cites": [
+        "RFC 6797 \u00a7 8.1 Strict-Transport-Security Response Header Field Processing",
+        "RFC 6797 \u00a7 6 Syntax",
+        "RFC 6797 \u00a7 6.1 Strict-Transport-Security HTTP Response Header Field",
+        "RFC 6797 \u00a7 Catalogue card (official RFC index)",
+        "RFC 6797 \u00a7 9.1 ERU Fundamental Definitions",
+        "RFC 6797 \u00a7 4 Terminology",
+        "RFC 6797 \u00a7 7.1 HTTP-over-Secure-Transport Request Type",
+        "RFC 6797 \u00a7 15 IANA Considerations",
+        "RFC 6797 \u00a7 14.1 Underlying Secure Transport Considerations",
+        "RFC 2310 \u00a7 4 The Safe response header field",
+        "RFC 1945 \u00a7 6.2 Response Header Fields",
+        "RFC 6797 \u00a7 7.2 HTTP Request Type",
+        "RFC 2310 \u00a7 Abstract",
+        "RFC 2310 \u00a7 1 Introduction",
+        "RFC 6797 \u00a7 8.1 Strict-Transport-Security Response Header Field Processing",
+        "RFC 2616 \u00a7 6.2 Response Header Fields",
+        "RFC 6797 \u00a7 5.1 HSTS Host Declaration",
+        "RFC 2068 \u00a7 6.2 Response Header Fields",
+        "RFC 6797 \u00a7 8.6 Missing Strict-Transport-Security Response Header Field",
+        "RFC 2310 \u00a7 2 Terminology and Notation",
+        "RFC 6797 \u00a7 5.3 HSTS Policy Storage and Maintenance by User Agents",
+        "RFC 6797 \u00a7 Abstract",
+        "RFC 4229 \u00a7 2.1.94 Header field: Security-Scheme",
+        "RFC 2310 \u00a7 Catalogue card (official RFC index)",
+        "RFC 6797 \u00a7 6.1 Strict-Transport-Security HTTP Response Header Field",
+        "RFC 9110 \u00a7 12.4.1 Absence",
+        "RFC 2310 \u00a7 4 The Safe response header field",
+        "RFC 6797 \u00a7 6.2 Examples",
+        "RFC 4229 \u00a7 2.1.67 Header field: Max-Forwards",
+        "RFC 6797 \u00a7 11.1 Non-Conformant User Agent Considerations",
+        "RFC 7231 \u00a7 7.4 Response Context",
+        "RFC 6797 \u00a7 6.1.1 The max-age Directive",
+        "RFC 2310 \u00a7 5 Security Considerations",
+        "RFC 6797 \u00a7 1 Introduction",
+        "RFC 6797 \u00a7 7.2 HTTP Request Type",
+        "RFC 4229 \u00a7 2.1.10 Header field: Allow",
+        "RFC 6797 \u00a7 9 Constructing an Effective Request URI",
+        "RFC 4229 \u00a7 2.1.8 Header field: Accept-Ranges",
+        "RFC 6797 \u00a7 11.4.2 Considerations for Offering Web Applications at Subdomains of",
+        "RFC 7615 \u00a7 5 Security Considerations"
+      ],
       "keyword_only": [
-        "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
-        "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
-        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase",
-        "RFC 2068 \u00a7 6.1.1 Status Code and Reason Phrase",
-        "RFC 9309 \u00a7 2.3.1.3 \"Unavailable\" Status"
+        "RFC 6797 \u00a7 8.1 Strict-Transport-Security Response Header Field Processing",
+        "RFC 6797 \u00a7 6.1 Strict-Transport-Security HTTP Response Header Field",
+        "RFC 9325 \u00a7 3.2 Strict TLS",
+        "RFC 9204 \u00a7 Appendix A Static Table",
+        "RFC 7469 \u00a7 2.2.2 HTTP Request Type"
       ],
       "meaning_only": [
-        "RFC 7725 \u00a7 Catalogue card (official RFC index)",
-        "RFC 6585 \u00a7 1 Introduction",
-        "RFC 7725 \u00a7 5 Security Considerations",
-        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase",
-        "RFC 6585 \u00a7 Catalogue card (official RFC index)"
+        "RFC 2310 \u00a7 4 The Safe response header field",
+        "RFC 1945 \u00a7 6.2 Response Header Fields",
+        "RFC 2310 \u00a7 Abstract",
+        "RFC 2616 \u00a7 6.2 Response Header Fields",
+        "RFC 2068 \u00a7 6.2 Response Header Fields"
       ],
       "old_build_meaning_no_filters": [
-        "RFC 7725 \u00a7 Catalogue card (official RFC index) (PROPOSED STANDARD, 2016)",
-        "RFC 6585 \u00a7 1 Introduction (PROPOSED STANDARD, 2012)",
-        "RFC 7725 \u00a7 5 Security Considerations (PROPOSED STANDARD, 2016)",
-        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase (INFORMATIONAL, 1996)",
-        "RFC 6585 \u00a7 Catalogue card (official RFC index) (PROPOSED STANDARD, 2012)"
+        "RFC 2310 \u00a7 4 The Safe response header field (HISTORIC, 1998)",
+        "RFC 1945 \u00a7 6.2 Response Header Fields (INFORMATIONAL, 1996)",
+        "RFC 2310 \u00a7 Abstract (HISTORIC, 1998)",
+        "RFC 2616 \u00a7 6.2 Response Header Fields (DRAFT STANDARD, 1999)",
+        "RFC 2068 \u00a7 6.2 Response Header Fields (PROPOSED STANDARD, 1997)"
       ]
     },
     {
@@ -2117,14 +2206,15 @@
         "year: 2022"
       ],
       "filter_count": 3,
-      "ms": 2063,
+      "ms": 291,
       "timing": {
-        "keyword_ms": 1692,
-        "meaning_ms": 78,
-        "rerank_ms": 293
+        "keyword_ms": 25,
+        "meaning_ms": 12,
+        "rerank_ms": 254
       },
       "hits": [
         {
+          "chunk": 424308,
           "cite": "RFC 9111 \u00a7 Abstract",
           "title": "HTTP Caching",
           "type": "INTERNET STANDARD",
@@ -2135,6 +2225,7 @@
           "text": "The Hypertext Transfer Protocol (HTTP) is a stateless application- level protocol for distributed, collaborative, hypertext information systems. This document defines HTTP caches and the associated header fields that con"
         },
         {
+          "chunk": 424324,
           "cite": "RFC 9111 \u00a7 3.3 Storing Incomplete Responses",
           "title": "HTTP Caching",
           "type": "INTERNET STANDARD",
@@ -2145,6 +2236,7 @@
           "text": "to a client without explicitly marking it using the 206 (Partial Content) status code."
         },
         {
+          "chunk": 424309,
           "cite": "RFC 9111 \u00a7 1 Introduction",
           "title": "HTTP Caching",
           "type": "INTERNET STANDARD",
@@ -2155,6 +2247,7 @@
           "text": "The Hypertext Transfer Protocol (HTTP) is a stateless application- level request/response protocol that uses extensible semantics and self-descriptive messages for flexible interaction with network-based hypertext inform"
         },
         {
+          "chunk": 423989,
           "cite": "RFC 9110 \u00a7 9.2.3 Methods and Caching",
           "title": "HTTP Semantics",
           "type": "INTERNET STANDARD",
@@ -2165,6 +2258,7 @@
           "text": "For a cache to store and use a response, the associated method needs to explicitly allow caching and to detail under what conditions a response can be used to satisfy subsequent requests; a method definition that does no"
         },
         {
+          "chunk": 423998,
           "cite": "RFC 9110 \u00a7 9.3.3 POST",
           "title": "HTTP Semantics",
           "type": "INTERNET STANDARD",
@@ -2174,6 +2268,90 @@
           "rerank": 1.78,
           "text": "representation via a method more amenable to shared caching, though at the cost of an extra request if the user agent does not already have the representation cached."
         }
+      ],
+      "hybrid_order": [
+        424314,
+        424308,
+        424306,
+        424359,
+        424393,
+        424329,
+        424309,
+        424389,
+        424307,
+        424363,
+        423829,
+        424391,
+        424367,
+        424324,
+        423989,
+        424320,
+        424371,
+        424394,
+        424392,
+        424370,
+        424317,
+        424310,
+        424396,
+        424339,
+        424315,
+        424316,
+        424332,
+        424337,
+        424326,
+        424312,
+        424388,
+        423998,
+        424351,
+        424401,
+        424386,
+        424362,
+        423971,
+        424399,
+        424378,
+        424344
+      ],
+      "hybrid_order_cites": [
+        "RFC 9111 \u00a7 2 Overview of Cache Operation",
+        "RFC 9111 \u00a7 Abstract",
+        "RFC 9111 \u00a7 Catalogue card (official RFC index)",
+        "RFC 9111 \u00a7 5 Field Definitions",
+        "RFC 9111 \u00a7 7 Security Considerations",
+        "RFC 9111 \u00a7 4 Constructing Responses from Caches",
+        "RFC 9111 \u00a7 1 Introduction",
+        "RFC 9111 \u00a7 5.4 Pragma",
+        "RFC 9111 \u00a7 Front matter",
+        "RFC 9111 \u00a7 5.2.1 Request Directives",
+        "RFC 9110 \u00a7 3.8 Caches",
+        "RFC 9111 \u00a7 6 Relationship to Applications and Other Caches",
+        "RFC 9111 \u00a7 5.2.1.4 no-cache",
+        "RFC 9111 \u00a7 3.3 Storing Incomplete Responses",
+        "RFC 9110 \u00a7 9.2.3 Methods and Caching",
+        "RFC 9111 \u00a7 3.1 Storing Header and Trailer Fields",
+        "RFC 9111 \u00a7 5.2.2 Response Directives",
+        "RFC 9111 \u00a7 7.1 Cache Poisoning",
+        "RFC 9111 \u00a7 6 Relationship to Applications and Other Caches",
+        "RFC 9111 \u00a7 5.2.1.7 only-if-cached",
+        "RFC 9111 \u00a7 3 Storing Responses in Caches",
+        "RFC 9111 \u00a7 1 Introduction",
+        "RFC 9111 \u00a7 7.3 Caching of Sensitive Information",
+        "RFC 9111 \u00a7 4.2.2 Calculating Heuristic Freshness",
+        "RFC 9111 \u00a7 2 Overview of Cache Operation",
+        "RFC 9111 \u00a7 2 Overview of Cache Operation",
+        "RFC 9111 \u00a7 4.1 Calculating Cache Keys with the Vary Header Field",
+        "RFC 9111 \u00a7 4.2.1 Calculating Freshness Lifetime",
+        "RFC 9111 \u00a7 3.5 Storing Responses to Authenticated Requests",
+        "RFC 9111 \u00a7 1.2.1 Imported Rules",
+        "RFC 9111 \u00a7 5.3 Expires",
+        "RFC 9110 \u00a7 9.3.3 POST",
+        "RFC 9111 \u00a7 4.3.2 Handling a Received Validation Request",
+        "RFC 9111 \u00a7 Appendix A Collected ABNF",
+        "RFC 9111 \u00a7 5.2.4 Cache Directive Registry",
+        "RFC 9111 \u00a7 5.2 Cache-Control",
+        "RFC 9110 \u00a7 8.8.2.2 Comparison",
+        "RFC 9111 \u00a7 8.2 Cache Directive Registration",
+        "RFC 9111 \u00a7 5.2.2.6 no-transform",
+        "RFC 9111 \u00a7 4.3 Validation"
       ],
       "keyword_only": [
         "RFC 9111 \u00a7 Appendix A Collected ABNF",
@@ -2198,88 +2376,351 @@
       ]
     },
     {
-      "q": "What GUID is concatenated with the Sec-WebSocket-Key in the WebSocket opening handshake?",
+      "q": "What is the ICMP echo message used for?",
       "filters": "none",
       "chips": [],
       "filter_count": null,
-      "ms": 379,
+      "ms": 396,
       "timing": {
-        "keyword_ms": 56,
-        "meaning_ms": 28,
-        "rerank_ms": 294
+        "keyword_ms": 131,
+        "meaning_ms": 18,
+        "rerank_ms": 247
       },
       "hits": [
         {
-          "cite": "RFC 6455 \u00a7 1.3 Opening Handshake",
-          "title": "The WebSocket Protocol",
-          "type": "PROPOSED STANDARD",
-          "year": 2011,
-          "kw_rank": 1,
+          "chunk": 186533,
+          "cite": "RFC 4443 \u00a7 4.1 Echo Request Message",
+          "title": "Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification",
+          "type": "INTERNET STANDARD",
+          "year": 2006,
+          "kw_rank": 25,
           "meaning_rank": 5,
-          "rerank": 6.01,
-          "text": "clients, this header field may be sent if it makes sense in the context of those clients. Finally, the server has to prove to the client that it received the client's WebSocket handshake, so that the server doesn't accep"
+          "rerank": 6.38,
+          "text": "Upper Layer Notification Echo Request messages MAY be passed to processes receiving ICMP messages."
         },
         {
-          "cite": "RFC 6455 \u00a7 1.3 Opening Handshake",
-          "title": "The WebSocket Protocol",
-          "type": "PROPOSED STANDARD",
-          "year": 2011,
-          "kw_rank": 3,
-          "meaning_rank": 13,
-          "rerank": 5.43,
-          "text": "The |Connection| and |Upgrade| header fields complete the HTTP Upgrade. The |Sec-WebSocket-Accept| header field indicates whether the server is willing to accept the connection. If present, this header field must include"
+          "chunk": 82158,
+          "cite": "RFC 2463 \u00a7 4.1 Echo Request Message",
+          "title": "Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification",
+          "type": "DRAFT STANDARD",
+          "year": 1998,
+          "kw_rank": 24,
+          "meaning_rank": 6,
+          "rerank": 6.38,
+          "text": "Upper layer notification Echo Request messages MAY be passed to processes receiving ICMP messages."
         },
         {
-          "cite": "RFC 7118 \u00a7 4.1 Handshake",
-          "title": "The WebSocket Protocol as a Transport for the Session Initiation Protocol (SIP)",
-          "type": "PROPOSED STANDARD",
-          "year": 2014,
-          "kw_rank": 22,
+          "chunk": 262366,
+          "cite": "RFC 5879 \u00a7 8.3.3 ICMP Checks",
+          "title": "Heuristics for Detecting ESP-NULL Packets",
+          "type": "INFORMATIONAL",
+          "year": 2010,
+          "kw_rank": 19,
           "meaning_rank": null,
-          "rerank": 2.94,
-          "text": "The SIP WebSocket Client and SIP WebSocket Server negotiate usage of the WebSocket SIP subprotocol during the WebSocket handshake procedure as defined in Section 1.3 of [RFC6455]. The client MUST include the value \"sip\" "
+          "rerank": 6.23,
+          "text": "As ICMP messages are usually sent as return packets for other packets, they are not very common packets to get as first packets for the SA, the ICMP ECHO_REQUEST message being a noteworthy exception. ICMP ECHO_REQUEST ha"
         },
         {
-          "cite": "RFC 7395 \u00a7 3.1 Handshake",
-          "title": "An Extensible Messaging and Presence Protocol (XMPP) Subprotocol for WebSocket",
-          "type": "PROPOSED STANDARD",
-          "year": 2014,
-          "kw_rank": 6,
-          "meaning_rank": null,
-          "rerank": 2.72,
-          "text": "The XMPP subprotocol is used to transport XMPP over a WebSocket connection. The client and server agree to this protocol during the WebSocket handshake (see Section 1.3 of [RFC6455]). During the WebSocket handshake, the "
+          "chunk": 82160,
+          "cite": "RFC 2463 \u00a7 4.2 Echo Reply Message",
+          "title": "Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification",
+          "type": "DRAFT STANDARD",
+          "year": 1998,
+          "kw_rank": null,
+          "meaning_rank": 8,
+          "rerank": 5.82,
+          "text": "that Echo Request message. An Echo Reply SHOULD be sent in response to an Echo Request message sent to an IPv6 multicast address. The source address of the reply MUST be a unicast address belonging to the interface on wh"
         },
         {
-          "cite": "RFC 7692 \u00a7 3 Complementary Terminology",
-          "title": "Compression Extensions for WebSocket",
-          "type": "PROPOSED STANDARD",
-          "year": 2015,
-          "kw_rank": 18,
-          "meaning_rank": 37,
-          "rerank": 2.63,
-          "text": "This document defines some terms about WebSocket and WebSocket extension mechanisms that are underspecified or not defined at all in [RFC6455]. data message - a message consisting of data frames as defined in Section 5.6"
+          "chunk": 186535,
+          "cite": "RFC 4443 \u00a7 4.2 Echo Reply Message",
+          "title": "Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification",
+          "type": "INTERNET STANDARD",
+          "year": 2006,
+          "kw_rank": null,
+          "meaning_rank": 12,
+          "rerank": 5.65,
+          "text": "that Echo Request message. An Echo Reply SHOULD be sent in response to an Echo Request message sent to an IPv6 multicast or anycast address. In this case, the source address of the reply MUST be a unicast address belongi"
         }
       ],
+      "hybrid_order": [
+        382027,
+        62697,
+        382033,
+        331270,
+        382019,
+        21796,
+        382024,
+        446492,
+        186533,
+        82158,
+        47770,
+        51652,
+        186545,
+        382021,
+        382020,
+        179215,
+        47771,
+        51653,
+        41227,
+        382037,
+        82160,
+        22666,
+        382028,
+        62696,
+        186535,
+        192227,
+        282698,
+        21795,
+        108232,
+        262366,
+        62693,
+        19973,
+        331397,
+        23949,
+        65807,
+        19975,
+        23951,
+        50766,
+        84675,
+        65809
+      ],
+      "hybrid_order_cites": [
+        "RFC 8335 \u00a7 4 ICMP Message Processing",
+        "RFC 2075 \u00a7 Introduction",
+        "RFC 8335 \u00a7 6 Updates to RFC 4884",
+        "RFC 7276 \u00a7 4.1 IP Ping",
+        "RFC 8335 \u00a7 2 ICMP Extended Echo Request",
+        "RFC 1122 \u00a7 3 INTERNET LAYER PROTOCOLS",
+        "RFC 8335 \u00a7 3 ICMP Extended Echo Reply",
+        "RFC 9508 \u00a7 2 Background on IP-Based Ping Operation",
+        "RFC 4443 \u00a7 4.1 Echo Request Message",
+        "RFC 2463 \u00a7 4.1 Echo Request Message",
+        "RFC 1716 \u00a7 4.3.3.6 Echo Request/Reply",
+        "RFC 1812 \u00a7 4.3.3.6 Echo Request/Reply",
+        "RFC 4443 \u00a7 Appendix A - Changes since RFC 2463",
+        "RFC 8335 \u00a7 2 ICMP Extended Echo Request",
+        "RFC 8335 \u00a7 2 ICMP Extended Echo Request",
+        "RFC 4293 \u00a7 5 Definitions",
+        "RFC 1716 \u00a7 4.3.3.6 Echo Request/Reply",
+        "RFC 1812 \u00a7 4.3.3.6 Echo Request/Reply",
+        "RFC 1575 \u00a7 3 The Generic Echo Function",
+        "RFC 8335 \u00a7 8 Security Considerations",
+        "RFC 2463 \u00a7 4.2 Echo Reply Message",
+        "RFC 1139 \u00a7 2 The Generic Echo Function",
+        "RFC 8335 \u00a7 4 ICMP Message Processing",
+        "RFC 2075 \u00a7 Introduction",
+        "RFC 4443 \u00a7 4.2 Echo Reply Message",
+        "RFC 4560 \u00a7 1.2 Traceroute",
+        "RFC 6269 \u00a7 9 ICMP",
+        "RFC 1122 \u00a7 3 INTERNET LAYER PROTOCOLS",
+        "RFC 2925 \u00a7 1.0 Introduction",
+        "RFC 5879 \u00a7 8.3.3 ICMP Checks",
+        "RFC 2075 \u00a7 Introduction",
+        "RFC 1066 \u00a7 5.5 The ICMP Group",
+        "RFC 7279 \u00a7 2.2 Applications Using ICMP",
+        "RFC 1156 \u00a7 5.5 The ICMP Group",
+        "RFC 2151 \u00a7 3.2 Ping",
+        "RFC 1066 \u00a7 5.5 The ICMP Group",
+        "RFC 1156 \u00a7 5.5 The ICMP Group",
+        "RFC 1788 \u00a7 1.4 Messages",
+        "RFC 2521 \u00a7 2 Message Formats",
+        "RFC 2151 \u00a7 3.2 Ping"
+      ],
       "keyword_only": [
-        "RFC 6455 \u00a7 1.3 Opening Handshake",
-        "RFC 6455 \u00a7 11.3.1 Sec-WebSocket-Key",
-        "RFC 8323 \u00a7 4.1 Opening Handshake",
-        "RFC 7395 \u00a7 3.1 Handshake",
-        "RFC 7692 \u00a7 3 Complementary Terminology"
+        "RFC 8335 \u00a7 4 ICMP Message Processing",
+        "RFC 2075 \u00a7 Introduction",
+        "RFC 8335 \u00a7 3 ICMP Extended Echo Reply",
+        "RFC 1716 \u00a7 4.3.3.6 Echo Request/Reply",
+        "RFC 1812 \u00a7 4.3.3.6 Echo Request/Reply"
       ],
       "meaning_only": [
-        "RFC 6455 \u00a7 1.3 Opening Handshake",
-        "RFC 6455 \u00a7 4.2.1 Reading the Client's Opening Handshake",
-        "RFC 7355 \u00a7 5.2 SIP over Secure WebSocket (WSS)",
-        "RFC 7355 \u00a7 5.1 SIP over WebSocket (WS)",
-        "RFC 8441 \u00a7 5 Using Extended CONNECT to Bootstrap the WebSocket Protocol"
+        "RFC 8335 \u00a7 4 ICMP Message Processing",
+        "RFC 2075 \u00a7 Introduction",
+        "RFC 8335 \u00a7 6 Updates to RFC 4884",
+        "RFC 7276 \u00a7 4.1 IP Ping",
+        "RFC 4443 \u00a7 4.1 Echo Request Message"
       ],
       "old_build_meaning_no_filters": [
-        "RFC 6455 \u00a7 1.3 Opening Handshake (PROPOSED STANDARD, 2011)",
-        "RFC 6455 \u00a7 4.2.1 Reading the Client's Opening Handshake (PROPOSED STANDARD, 2011)",
-        "RFC 7355 \u00a7 5.2 SIP over Secure WebSocket (WSS) (INFORMATIONAL, 2014)",
-        "RFC 7355 \u00a7 5.1 SIP over WebSocket (WS) (INFORMATIONAL, 2014)",
-        "RFC 8441 \u00a7 5 Using Extended CONNECT to Bootstrap the WebSocket Protocol (PROPOSED STANDARD, 2018)"
+        "RFC 8335 \u00a7 4 ICMP Message Processing (PROPOSED STANDARD, 2018)",
+        "RFC 2075 \u00a7 Introduction (EXPERIMENTAL, 1997)",
+        "RFC 8335 \u00a7 6 Updates to RFC 4884 (PROPOSED STANDARD, 2018)",
+        "RFC 7276 \u00a7 4.1 IP Ping (INFORMATIONAL, 2014)",
+        "RFC 4443 \u00a7 4.1 Echo Request Message (INTERNET STANDARD, 2006)"
+      ]
+    },
+    {
+      "q": "Which HTTP status code means Unavailable For Legal Reasons?",
+      "filters": "none",
+      "chips": [],
+      "filter_count": null,
+      "ms": 346,
+      "timing": {
+        "keyword_ms": 61,
+        "meaning_ms": 19,
+        "rerank_ms": 266
+      },
+      "hits": [
+        {
+          "chunk": 352825,
+          "cite": "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
+          "title": "An HTTP Status Code to Report Legal Obstacles",
+          "type": "PROPOSED STANDARD",
+          "year": 2016,
+          "kw_rank": 2,
+          "meaning_rank": 8,
+          "rerank": 9.28,
+          "text": "it is possible that if the legal demands were removed, a request for the resource still might not succeed. Note that in many cases clients can still access the denied resource by using technical countermeasures such as a"
+        },
+        {
+          "chunk": 352824,
+          "cite": "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
+          "title": "An HTTP Status Code to Report Legal Obstacles",
+          "type": "PROPOSED STANDARD",
+          "year": 2016,
+          "kw_rank": 1,
+          "meaning_rank": 6,
+          "rerank": 8.99,
+          "text": "This status code indicates that the server is denying access to the resource as a consequence of a legal demand. The server in question might not be an origin server. This type of legal demand typically most directly aff"
+        },
+        {
+          "chunk": 424196,
+          "cite": "RFC 9110 \u00a7 15.6.4 503 Service Unavailable",
+          "title": "HTTP Semantics",
+          "type": "INTERNET STANDARD",
+          "year": 2022,
+          "kw_rank": 24,
+          "meaning_rank": null,
+          "rerank": 5.42,
+          "text": "The 503 (Service Unavailable) status code indicates that the server is currently unable to handle the request due to a temporary overload or scheduled maintenance, which will likely be alleviated after some delay. The se"
+        },
+        {
+          "chunk": 379409,
+          "cite": "RFC 8280 \u00a7 5.2.3.7 HTTP Status Code 451",
+          "title": "Research into Human Rights Protocol Considerations",
+          "type": "INFORMATIONAL",
+          "year": 2017,
+          "kw_rank": 23,
+          "meaning_rank": 47,
+          "rerank": 5.09,
+          "text": "like the \"Chilling Effects\" project that are crawling the Web to get an indication of censorship (IETF discussion on 451 -- author's field notes, March 2015). There was no outright objection during the Dallas meeting aga"
+        },
+        {
+          "chunk": 329029,
+          "cite": "RFC 7231 \u00a7 6.6.4 503 Service Unavailable",
+          "title": "Hypertext Transfer Protocol (HTTP/1.1): Semantics and Content",
+          "type": "PROPOSED STANDARD",
+          "year": 2014,
+          "kw_rank": 25,
+          "meaning_rank": null,
+          "rerank": 5.03,
+          "text": "The 503 (Service Unavailable) status code indicates that the server is currently unable to handle the request due to a temporary overload or scheduled maintenance, which will likely be alleviated after some delay. The se"
+        }
+      ],
+      "hybrid_order": [
+        352824,
+        352828,
+        352819,
+        57154,
+        352825,
+        352827,
+        352821,
+        352820,
+        62004,
+        352823,
+        352822,
+        430359,
+        430499,
+        424436,
+        352826,
+        379409,
+        298576,
+        435706,
+        158302,
+        435707,
+        298573,
+        424129,
+        427980,
+        379407,
+        379411,
+        121239,
+        357270,
+        298575,
+        379410,
+        424164,
+        67019,
+        424127,
+        90126,
+        424188,
+        357265,
+        298589,
+        171191,
+        424196,
+        430357,
+        329029
+      ],
+      "hybrid_order_cites": [
+        "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
+        "RFC 7725 \u00a7 6 IANA Considerations",
+        "RFC 7725 \u00a7 Catalogue card (official RFC index)",
+        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase",
+        "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
+        "RFC 7725 \u00a7 5 Security Considerations",
+        "RFC 7725 \u00a7 Abstract",
+        "RFC 7725 \u00a7 Front matter",
+        "RFC 2068 \u00a7 6.1.1 Status Code and Reason Phrase",
+        "RFC 7725 \u00a7 2 Requirements",
+        "RFC 7725 \u00a7 1 Introduction",
+        "RFC 9205 \u00a7 4.6 Using HTTP Status Codes",
+        "RFC 9209 \u00a7 2.3.4 Destination Unavailable",
+        "RFC 9112 \u00a7 4 Status Line",
+        "RFC 7725 \u00a7 4 Identifying Blocking Entities",
+        "RFC 8280 \u00a7 5.2.3.7 HTTP Status Code 451",
+        "RFC 6585 \u00a7 1 Introduction",
+        "RFC 9309 \u00a7 2.3.1.3 \"Unavailable\" Status",
+        "RFC 3887 \u00a7 3 Initialization and Option Response",
+        "RFC 9309 \u00a7 2.3.1.4 \"Unreachable\" Status",
+        "RFC 6585 \u00a7 Catalogue card (official RFC index)",
+        "RFC 9110 \u00a7 15.1 Overview of Status Codes",
+        "RFC 9171 \u00a7 6.1.1 Bundle Status Reports",
+        "RFC 8280 \u00a7 5.2.3.7 HTTP Status Code 451",
+        "RFC 8280 \u00a7 5.2.3.7 HTTP Status Code 451",
+        "RFC 3205 \u00a7 8 Issues regarding use of HTTP status codes",
+        "RFC 7826 \u00a7 8.1.1 Status Code and Reason Phrase",
+        "RFC 6585 \u00a7 Abstract",
+        "RFC 8280 \u00a7 5.2.3.7 HTTP Status Code 451",
+        "RFC 9110 \u00a7 15.4.7 306 (Unused)",
+        "RFC 2169 \u00a7 3.1 N2L (URN to URL):",
+        "RFC 9110 \u00a7 15 Status Codes",
+        "RFC 2616 \u00a7 6.1.1 Status Code and Reason Phrase",
+        "RFC 9110 \u00a7 15.5.19 418 (Unused)",
+        "RFC 7826 \u00a7 8.1.1 Status Code and Reason Phrase",
+        "RFC 6585 \u00a7 8 IANA Considerations",
+        "RFC 4130 \u00a7 5.4 HTTP Response Status Codes",
+        "RFC 9110 \u00a7 15.6.4 503 Service Unavailable",
+        "RFC 9205 \u00a7 4.6 Using HTTP Status Codes",
+        "RFC 7231 \u00a7 6.6.4 503 Service Unavailable"
+      ],
+      "keyword_only": [
+        "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
+        "RFC 7725 \u00a7 3 451 Unavailable For Legal Reasons",
+        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase",
+        "RFC 2068 \u00a7 6.1.1 Status Code and Reason Phrase",
+        "RFC 9309 \u00a7 2.3.1.3 \"Unavailable\" Status"
+      ],
+      "meaning_only": [
+        "RFC 7725 \u00a7 Catalogue card (official RFC index)",
+        "RFC 6585 \u00a7 1 Introduction",
+        "RFC 7725 \u00a7 5 Security Considerations",
+        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase",
+        "RFC 6585 \u00a7 Catalogue card (official RFC index)"
+      ],
+      "old_build_meaning_no_filters": [
+        "RFC 7725 \u00a7 Catalogue card (official RFC index) (PROPOSED STANDARD, 2016)",
+        "RFC 6585 \u00a7 1 Introduction (PROPOSED STANDARD, 2012)",
+        "RFC 7725 \u00a7 5 Security Considerations (PROPOSED STANDARD, 2016)",
+        "RFC 1945 \u00a7 6.1.1 Status Code and Reason Phrase (INFORMATIONAL, 1996)",
+        "RFC 6585 \u00a7 Catalogue card (official RFC index) (PROPOSED STANDARD, 2012)"
       ]
     },
     {
@@ -2290,14 +2731,15 @@
         "year: 2014"
       ],
       "filter_count": 13,
-      "ms": 1828,
+      "ms": 192,
       "timing": {
-        "keyword_ms": 1596,
-        "meaning_ms": 65,
-        "rerank_ms": 166
+        "keyword_ms": 55,
+        "meaning_ms": 6,
+        "rerank_ms": 130
       },
       "hits": [
         {
+          "chunk": 330425,
           "cite": "RFC 7258 \u00a7 4 Security Considerations",
           "title": "Pervasive Monitoring Is an Attack",
           "type": "BEST CURRENT PRACTICE",
@@ -2308,6 +2750,7 @@
           "text": "This document is entirely about privacy. More information about the relationship between security and privacy threats can be found in [RFC6973]. Section 5.1.1 of [RFC6973] specifically addresses surveillance as a combine"
         },
         {
+          "chunk": 330424,
           "cite": "RFC 7258 \u00a7 3 Process Note",
           "title": "Pervasive Monitoring Is an Attack",
           "type": "BEST CURRENT PRACTICE",
@@ -2318,6 +2761,7 @@
           "text": "In the past, architectural statements of this sort, e.g., [RFC1984] and [RFC2804], have been published as joint products of the Internet Engineering Steering Group (IESG) and the Internet Architecture Board (IAB). Howeve"
         },
         {
+          "chunk": 325079,
           "cite": "RFC 7154 \u00a7 Abstract",
           "title": "IETF Guidelines for Conduct",
           "type": "BEST CURRENT PRACTICE",
@@ -2328,6 +2772,7 @@
           "text": "This document provides a set of guidelines for personal interaction in the Internet Engineering Task Force. The guidelines recognize the diversity of IETF participants, emphasize the value of mutual respect, and stress t"
         },
         {
+          "chunk": 323824,
           "cite": "RFC 7141 \u00a7 4.2.2 Transport Bias When Decoding",
           "title": "Byte and Packet Congestion Notification",
           "type": "BEST CURRENT PRACTICE",
@@ -2338,6 +2783,7 @@
           "text": "The paper originally proposing TFRC with virtual packets (VP-TFRC) [CCvarPktSize] proposed that there should perhaps be two variants to cater for the different variants of RED. However, as the TFRC-SP authors point out, "
         },
         {
+          "chunk": 325077,
           "cite": "RFC 7154 \u00a7 Catalogue card (official RFC index)",
           "title": "IETF Guidelines for Conduct",
           "type": "BEST CURRENT PRACTICE",
@@ -2347,6 +2793,90 @@
           "rerank": -10.95,
           "text": "RFC 7154: \"IETF Guidelines for Conduct\". Status: BEST CURRENT PRACTICE. Published March 2014. Authors: S. Moonesamy. Stream: IETF. Pages: 7. Obsoletes: RFC 3184. Abstract: This document provides a set of guidelines for p"
         }
+      ],
+      "hybrid_order": [
+        330416,
+        330425,
+        330414,
+        330417,
+        330415,
+        330423,
+        330419,
+        330421,
+        330424,
+        330422,
+        330418,
+        330420,
+        323298,
+        325079,
+        325077,
+        323297,
+        323295,
+        331390,
+        323824,
+        323784,
+        328633,
+        323296,
+        328634,
+        323795,
+        332666,
+        323770,
+        323305,
+        323814,
+        337683,
+        323776,
+        323186,
+        325078,
+        332671,
+        332664,
+        328565,
+        331394,
+        323040,
+        323301,
+        337681,
+        323303
+      ],
+      "hybrid_order_cites": [
+        "RFC 7258 \u00a7 Abstract",
+        "RFC 7258 \u00a7 4 Security Considerations",
+        "RFC 7258 \u00a7 Catalogue card (official RFC index)",
+        "RFC 7258 \u00a7 1 Pervasive Monitoring Is a Widespread Attack on Privacy",
+        "RFC 7258 \u00a7 Front matter",
+        "RFC 7258 \u00a7 2 The IETF Will Work to Mitigate Pervasive Monitoring",
+        "RFC 7258 \u00a7 1 Pervasive Monitoring Is a Widespread Attack on Privacy",
+        "RFC 7258 \u00a7 2 The IETF Will Work to Mitigate Pervasive Monitoring",
+        "RFC 7258 \u00a7 3 Process Note",
+        "RFC 7258 \u00a7 2 The IETF Will Work to Mitigate Pervasive Monitoring",
+        "RFC 7258 \u00a7 1 Pervasive Monitoring Is a Widespread Attack on Privacy",
+        "RFC 7258 \u00a7 2 The IETF Will Work to Mitigate Pervasive Monitoring",
+        "RFC 7127 \u00a7 1 Introduction",
+        "RFC 7154 \u00a7 Abstract",
+        "RFC 7154 \u00a7 Catalogue card (official RFC index)",
+        "RFC 7127 \u00a7 Abstract",
+        "RFC 7127 \u00a7 Catalogue card (official RFC index)",
+        "RFC 7279 \u00a7 Abstract",
+        "RFC 7141 \u00a7 4.2.2 Transport Bias When Decoding",
+        "RFC 7141 \u00a7 2 Recommendations",
+        "RFC 7227 \u00a7 22 Should the New Document Update Existing RFCs?",
+        "RFC 7127 \u00a7 Front matter",
+        "RFC 7227 \u00a7 22 Should the New Document Update Existing RFCs?",
+        "RFC 7141 \u00a7 3 Motivating Arguments",
+        "RFC 7300 \u00a7 Abstract",
+        "RFC 7141 \u00a7 Front matter",
+        "RFC 7127 \u00a7 4 Further Considerations",
+        "RFC 7141 \u00a7 4.1.2 Congestion Measurement without a Queue",
+        "RFC 7423 \u00a7 Abstract",
+        "RFC 7141 \u00a7 1 Introduction",
+        "RFC 7126 \u00a7 1.1 Terminology and Conventions Used in This Document",
+        "RFC 7154 \u00a7 Front matter",
+        "RFC 7300 \u00a7 6 IANA Considerations",
+        "RFC 7300 \u00a7 Catalogue card (official RFC index)",
+        "RFC 7227 \u00a7 Abstract",
+        "RFC 7279 \u00a7 2.1 Classification of Existing Message Types",
+        "RFC 7120 \u00a7 Abstract",
+        "RFC 7127 \u00a7 3 Characterization of Specifications",
+        "RFC 7423 \u00a7 Catalogue card (official RFC index)",
+        "RFC 7127 \u00a7 3.1 Characterization of IETF Proposed Standard Specifications"
       ],
       "keyword_only": [
         "RFC 7258 \u00a7 1 Pervasive Monitoring Is a Widespread Attack on Privacy",
