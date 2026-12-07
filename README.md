@@ -4,6 +4,10 @@ Answers questions from your own documents, cites the exact section for every cla
 
 **Status (6 December 2026):** run for real on **9,871 real public documents** (the full RFC series, the Internet's technical standards, 1968 to 2026), split into **478,205 searchable pieces**, on one laptop (Apple M4, 24 GB) with free local models. Scored on a 100-question trap test (60 real questions, 40 traps): **40 of 40 traps refused, nothing made up; 54 of 60 real questions answered correctly with a citation.** All numbers below come from that run; the raw results are in [`evals/results/`](evals/results/). The original 3-document demo is still here and unchanged.
 
+## Watch it work
+
+[Watch the demo (MP4, opens in GitHub's player)](docs/media/rag-knowledge-assistant-demo.mp4): the assistant answering from 9,871 real documents, citing the section, and refusing when the answer is not there.
+
 ## What it does
 
 | Part | What it does | Why it matters |
